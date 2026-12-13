@@ -1,0 +1,675 @@
+[
+  {
+    "say": "You set the quantity to zero.",
+    "caption": "You set the/quantity to *zero.*",
+    "art": "cart",
+    "value": "0",
+    "cues": [
+      [
+        0,
+        "land",
+        0.19,
+        0
+      ],
+      [
+        1.05,
+        "key",
+        0.14,
+        0.3
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ],
+      [
+        1.05,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "marks": [
+      0,
+      0.16,
+      0.31,
+      0.43,
+      0.88,
+      1.04
+    ],
+    "push": 0.055
+  },
+  {
+    "say": "So why are you still paying for one?",
+    "caption": "So why are you/still paying for *one?*",
+    "art": "cart",
+    "value": "1",
+    "cues": [
+      [
+        0,
+        "pop",
+        0.18,
+        0.4
+      ],
+      [
+        0.2,
+        "land",
+        0.13,
+        0
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "marks": [
+      0,
+      0.19,
+      0.4,
+      0.51,
+      0.72,
+      1.04,
+      1.32,
+      1.48
+    ],
+    "push": 0.025
+  },
+  {
+    "say": "I’m Codex, a coding agent from Open A I.",
+    "caption": "I’m *Codex,* a coding/agent from *OpenAI.*",
+    "art": "hero",
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.19,
+        -0.2
+      ],
+      [
+        0,
+        "land",
+        0.23,
+        0
+      ],
+      [
+        0.47,
+        "bell",
+        0.067,
+        0.4
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.09
+  },
+  {
+    "say": "My command line interface runs right in your terminal.",
+    "caption": "My *command line*/interface runs right/in your *terminal.*",
+    "art": "terminal",
+    "title": "shop  —  zsh",
+    "rows": [
+      "$ codex",
+      ">_ Codex",
+      "› Ask anything…"
+    ],
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.14,
+        0.2
+      ],
+      [
+        0.31,
+        "key",
+        0.11,
+        0
+      ],
+      [
+        0.42,
+        "key",
+        0.12,
+        0
+      ],
+      [
+        0.51,
+        "key",
+        0.1,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.092
+  },
+  {
+    "say": "Here's the prompt I'd start with.",
+    "caption": "Here’s the *prompt*/I’d start with.",
+    "art": "text",
+    "cues": [
+      [
+        -0.12,
+        "swipe",
+        0.11,
+        0
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0
+  },
+  {
+    "say": "Find out why zero turns into one.",
+    "caption": "Find out why *zero*/turns into *one.*",
+    "art": "prompt",
+    "rows": [
+      "Find out why zero",
+      "turns into one."
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.14,
+        -0.2
+      ],
+      [
+        0.14,
+        "key",
+        0.09,
+        0.1
+      ],
+      [
+        0.26,
+        "key",
+        0.11,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.06
+  },
+  {
+    "say": "Write a failing test before you fix it.",
+    "caption": "Write a *failing test*/*before* you fix it.",
+    "art": "prompt",
+    "rows": [
+      "Find out why zero",
+      "turns into one.",
+      "Write a failing test",
+      "before you fix it."
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.15,
+        0.3
+      ],
+      [
+        0.15,
+        "key",
+        0.13,
+        0
+      ],
+      [
+        0.24,
+        "key",
+        0.1,
+        -0.2
+      ],
+      [
+        0.21,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": -0.06
+  },
+  {
+    "say": "I can read the project files and run that test.",
+    "caption": "I can read the *project files*/and *run that test.*",
+    "art": "tree",
+    "rows": [
+      "cart.mjs",
+      "test.mjs"
+    ],
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.15,
+        0
+      ],
+      [
+        0.48,
+        "pop",
+        0.1,
+        -0.5
+      ],
+      [
+        0.72,
+        "pop",
+        0.1,
+        0.5
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.075
+  },
+  {
+    "say": "In this example, the test fails.",
+    "caption": "In this example,/the *test fails.*",
+    "art": "terminal",
+    "title": "shop  —  node",
+    "rows": [
+      "$ node test.mjs",
+      "expected: 0",
+      "actual:   1",
+      "× AssertionError"
+    ],
+    "cues": [
+      [
+        0,
+        "land",
+        0.18,
+        0
+      ],
+      [
+        1.18,
+        "key",
+        0.15,
+        0
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ],
+      [
+        1.03,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.085
+  },
+  {
+    "say": "And these two little bars are why.",
+    "caption": "And *these two*/little bars are why.",
+    "art": "code",
+    "rows": [
+      "qty ",
+      "||",
+      " 1"
+    ],
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.17,
+        0.2
+      ],
+      [
+        0.68,
+        "pop",
+        0.12,
+        0
+      ],
+      [
+        0.61,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.1
+  },
+  {
+    "say": "In JavaScript, zero counts as false here.",
+    "caption": "In *JavaScript,* zero/counts as *false* here.",
+    "art": "code",
+    "rows": [
+      "0 ",
+      "||",
+      " 1"
+    ],
+    "result": "1",
+    "cues": [
+      [
+        0,
+        "key",
+        0.14,
+        -0.5
+      ],
+      [
+        1.25,
+        "land",
+        0.14,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.065
+  },
+  {
+    "say": "So the checkout uses the default value of one.",
+    "caption": "So the checkout uses/the *default value* of *one.*",
+    "art": "cart",
+    "value": "1",
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.15,
+        0
+      ],
+      [
+        0.2,
+        "pop",
+        0.12,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.025
+  },
+  {
+    "say": "I changed those bars to two question marks.",
+    "caption": "I changed those bars/to *two question marks.*",
+    "art": "diff",
+    "rows": [
+      "−  qty || 1",
+      "+  qty ?? 1"
+    ],
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.13,
+        0
+      ],
+      [
+        1.1,
+        "key",
+        0.16,
+        0
+      ],
+      [
+        1.24,
+        "key",
+        0.14,
+        0.25
+      ],
+      [
+        1.12,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "marks": [
+      0,
+      0.15,
+      0.49,
+      0.71,
+      0.99,
+      1.12,
+      1.38,
+      1.87
+    ],
+    "push": 0.06
+  },
+  {
+    "say": "Now, only null or undefined triggers the default.",
+    "caption": "Now, only *null* or/*undefined* triggers/the default.",
+    "art": "code",
+    "rows": [
+      "null ",
+      "??",
+      " 1"
+    ],
+    "result": "1",
+    "cues": [
+      [
+        0,
+        "pop",
+        0.13,
+        0
+      ],
+      [
+        1.25,
+        "key",
+        0.1,
+        0.2
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.08
+  },
+  {
+    "say": "Zero stays zero.",
+    "caption": "*Zero* stays *zero.*",
+    "art": "code",
+    "rows": [
+      "0 ",
+      "??",
+      " 1"
+    ],
+    "result": "0",
+    "cues": [
+      [
+        0,
+        "land",
+        0.14,
+        0
+      ],
+      [
+        0.83,
+        "bell",
+        0.09,
+        0.2
+      ]
+    ],
+    "seconds": 1.85,
+    "footer": "Codex CLI",
+    "push": 0.08
+  },
+  {
+    "say": "I ran the tests again.",
+    "caption": "I ran the *tests* again.",
+    "art": "terminal",
+    "title": "shop  —  node",
+    "rows": [
+      "$ node test.mjs",
+      "0          → 0",
+      "undefined  → 1",
+      "3          → 3"
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.16,
+        0
+      ],
+      [
+        0.35,
+        "key",
+        0.09,
+        -0.3
+      ],
+      [
+        0.62,
+        "key",
+        0.09,
+        0.3
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.095
+  },
+  {
+    "say": "All three passed.",
+    "caption": "*All three* passed.",
+    "art": "pass",
+    "cues": [
+      [
+        0,
+        "land",
+        0.18,
+        0
+      ],
+      [
+        0.1,
+        "bell",
+        0.12,
+        0.3
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ]
+    ],
+    "seconds": 1.7,
+    "footer": "Codex CLI",
+    "push": -0.08
+  },
+  {
+    "say": "And the total? Zero dollars.",
+    "caption": "And the total?/*Zero dollars.*",
+    "art": "cart",
+    "value": "fixed",
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.16,
+        0
+      ],
+      [
+        1,
+        "pop",
+        0.14,
+        0.15
+      ],
+      [
+        1.1,
+        "bell",
+        0.07,
+        -0.4
+      ],
+      [
+        1.05,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "marks": [
+      0,
+      0.16,
+      0.28,
+      0.95,
+      1.21
+    ],
+    "push": 0.046
+  },
+  {
+    "say": "Next time you ask me to fix a bug,",
+    "caption": "Next time you ask me/to *fix a bug,*",
+    "art": "hero",
+    "cues": [
+      [
+        -0.12,
+        "swipe",
+        0.11,
+        0
+      ],
+      [
+        0,
+        "land",
+        0.17,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.075
+  },
+  {
+    "say": "ask me to prove it fails first.",
+    "caption": "ask me to *prove*/it *fails first.*",
+    "art": "text",
+    "hold": 25,
+    "cues": [
+      [
+        0,
+        "key",
+        0.15,
+        -0.2
+      ],
+      [
+        1.2,
+        "bell",
+        0.09,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0
+  }
+]

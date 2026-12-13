@@ -1,0 +1,1329 @@
+[
+  {
+    "stage": "hook",
+    "say": "Still typing a paragraph into Codex",
+    "caption": "Still typing/a *paragraph*/into *Codex*",
+    "speed": 1.07,
+    "hold": 4,
+    "sizes": [
+      125,
+      155,
+      105
+    ],
+    "pill": 2,
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        1.24,
+        "pop",
+        0.115,
+        0.27
+      ]
+    ],
+    "marks": [
+      0,
+      0.19,
+      0.57,
+      0.68,
+      1.23,
+      1.49
+    ],
+    "width": 1.31,
+    "start": 0,
+    "frames": 66,
+    "speech": 2.0471,
+    "cut": "blur",
+    "subtitle": "Still typing a paragraph into Codex"
+  },
+  {
+    "stage": "phone",
+    "say": "just to explain a broken button?",
+    "caption": "just to explain a/*broken button?*",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "poster",
+    "ring": true,
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.56,
+        "snap",
+        0.16,
+        0.46
+      ]
+    ],
+    "width": 1.31,
+    "start": 66,
+    "frames": 55,
+    "speech": 1.6978,
+    "marks": [
+      0,
+      0.22,
+      0.32,
+      0.64,
+      0.76,
+      1.12
+    ],
+    "subtitle": "just to explain a broken button?"
+  },
+  {
+    "stage": "title",
+    "say": "Here are three Codex commands",
+    "caption": "Here are/*3 Codex*/*commands*",
+    "speed": 1.07,
+    "hold": 4,
+    "sizes": [
+      124,
+      179,
+      147
+    ],
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "width": 1.31,
+    "start": 121,
+    "frames": 54,
+    "speech": 1.648,
+    "marks": [
+      0,
+      0.15,
+      0.38,
+      0.71,
+      1.16
+    ],
+    "subtitle": "Here are three Codex commands"
+  },
+  {
+    "stage": "promise",
+    "say": "that take you from a screenshot to a fix to a code review.",
+    "caption": "from a *screenshot*/to a *code review.*",
+    "speed": 1.07,
+    "hold": 4,
+    "items": [
+      "Screenshot",
+      "Fix",
+      "Review"
+    ],
+    "cues": [
+      [
+        0.25,
+        "pop",
+        0.098,
+        -0.52
+      ],
+      [
+        0.71,
+        "pop",
+        0.098,
+        0.0
+      ],
+      [
+        1.17,
+        "pop",
+        0.098,
+        0.52
+      ]
+    ],
+    "width": 1.31,
+    "start": 175,
+    "frames": 98,
+    "speech": 3.1079,
+    "cut": "whip",
+    "marks": [
+      0.39,
+      0.55,
+      0.66,
+      1.33,
+      1.57,
+      2.05,
+      2.38
+    ],
+    "subtitle": "that take you from a screenshot to a fix to a code review.",
+    "span": 1.83
+  },
+  {
+    "stage": "number",
+    "say": "First, the image flag.",
+    "caption": "First,/*the image flag.*",
+    "speed": 1.07,
+    "hold": 4,
+    "num": 1,
+    "command": "--image",
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "seconds": 1.85,
+    "width": 1.31,
+    "start": 273,
+    "frames": 56,
+    "speech": 1.1736,
+    "sizes": [
+      108,
+      145
+    ],
+    "marks": [
+      0,
+      0.43,
+      0.61,
+      0.81
+    ],
+    "subtitle": "First, the image flag."
+  },
+  {
+    "stage": "inspect",
+    "say": "Look at the bottom of this ticket page.",
+    "caption": "Look at the *bottom*/of this ticket page.",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "poster",
+    "cues": [
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 329,
+    "frames": 59,
+    "speech": 1.8227,
+    "cut": "blur",
+    "subtitle": "Look at the bottom of this ticket page."
+  },
+  {
+    "stage": "detail",
+    "say": "Most of the button is off the screen.",
+    "caption": "Most of the *button*/is off the screen.",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "poster",
+    "ring": true,
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.56,
+        "snap",
+        0.16,
+        0.46
+      ]
+    ],
+    "width": 1.31,
+    "start": 388,
+    "frames": 59,
+    "speech": 1.8295,
+    "subtitle": "Most of the button is off the screen."
+  },
+  {
+    "stage": "save",
+    "say": "Save a screenshot as bug dot P N G.",
+    "caption": "Save a screenshot/as *bug.png*",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "codex -i bug.png",
+    "asset": "poster",
+    "cues": [
+      [
+        0.67,
+        "bell",
+        0.089,
+        -0.37
+      ],
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 447,
+    "frames": 68,
+    "speech": 2.1037,
+    "marks": [
+      0,
+      0.26,
+      0.35,
+      0.89,
+      1.1
+    ],
+    "subtitle": "Save a screenshot as bug.png.",
+    "filename": "bug.png"
+  },
+  {
+    "stage": "attach",
+    "say": "In your terminal, type Codex, dash eye, and the file name.",
+    "caption": "Type *codex -i*/and the *file name.*",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "codex -i bug.png",
+    "asset": "poster",
+    "cues": [
+      [
+        0.67,
+        "bell",
+        0.089,
+        -0.37
+      ],
+      [
+        0.24,
+        "snap",
+        0.05,
+        0.24
+      ],
+      [
+        0.328,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.416,
+        "key",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.504,
+        "snap",
+        0.083,
+        -0.24
+      ],
+      [
+        0.592,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        0.72,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.808,
+        "snap",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.896,
+        "key",
+        0.083,
+        -0.24
+      ],
+      [
+        0.984,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        1.072,
+        "snap",
+        0.061,
+        -0.24
+      ]
+    ],
+    "width": 1.31,
+    "start": 515,
+    "frames": 95,
+    "speech": 3.0101,
+    "marks": [
+      0.81,
+      1.01,
+      1.35,
+      1.94,
+      2.05,
+      2.19,
+      2.44
+    ],
+    "subtitle": "In your terminal, type codex -i and the file name."
+  },
+  {
+    "stage": "prompt",
+    "say": "Then ask, why is this button clipped on mobile?",
+    "caption": "Then ask,/*why is this button*/clipped on mobile?",
+    "speed": 1.07,
+    "hold": 4,
+    "rows": [
+      "Why is this button clipped on mobile?",
+      "Find the cause and show the fix."
+    ],
+    "cues": [
+      [
+        0.24,
+        "snap",
+        0.05,
+        0.24
+      ],
+      [
+        0.328,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.416,
+        "key",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.504,
+        "snap",
+        0.083,
+        -0.24
+      ],
+      [
+        0.592,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        0.72,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.808,
+        "snap",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.896,
+        "key",
+        0.083,
+        -0.24
+      ],
+      [
+        0.984,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        1.072,
+        "snap",
+        0.061,
+        -0.24
+      ]
+    ],
+    "width": 1.31,
+    "start": 610,
+    "frames": 76,
+    "speech": 2.3678,
+    "marks": [
+      0,
+      0.23,
+      0.56,
+      0.74,
+      0.85,
+      1.02,
+      1.4,
+      1.72,
+      1.88
+    ],
+    "subtitle": "Then ask, why is this button clipped on mobile?"
+  },
+  {
+    "stage": "terminal",
+    "say": "Codex gets the picture alongside your prompt.",
+    "caption": "Codex gets the *picture*/alongside your *prompt.*",
+    "speed": 1.07,
+    "hold": 4,
+    "file": "cli",
+    "focus": "--image",
+    "chip": "-i, --image",
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.72,
+        "key",
+        0.17,
+        -0.41
+      ]
+    ],
+    "width": 1.31,
+    "start": 686,
+    "frames": 76,
+    "speech": 2.3874,
+    "cut": "whip",
+    "subtitle": "Codex gets the picture alongside your prompt."
+  },
+  {
+    "stage": "diff",
+    "say": "Here, the checkout row is fixed at four hundred and fifty six pixels.",
+    "caption": "The *checkout row*/is fixed at *456 pixels.*",
+    "speed": 1.07,
+    "hold": 4,
+    "before": "width: 456px;",
+    "after": "width: 100%;",
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "width": 1.31,
+    "start": 762,
+    "frames": 108,
+    "speech": 3.4428,
+    "subtitle": "Here, the checkout row is fixed at four hundred and fifty six pixels.",
+    "marks": [
+      0.1,
+      0.27,
+      0.73,
+      0.95,
+      1.17,
+      1.39,
+      1.55,
+      2.87
+    ]
+  },
+  {
+    "stage": "ruler",
+    "say": "The entire screen is only three hundred and sixty.",
+    "caption": "The *entire screen*/is only *360.*",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "poster",
+    "cues": [
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 870,
+    "frames": 80,
+    "speech": 2.5042,
+    "cut": "blur",
+    "subtitle": "The entire screen is only three hundred and sixty."
+  },
+  {
+    "stage": "repair",
+    "say": "Change that width to a hundred percent,",
+    "caption": "Change that width/to *100%*",
+    "speed": 1.07,
+    "hold": 4,
+    "before": "width: 456px;",
+    "after": "width: 100%;",
+    "cues": [
+      [
+        0.67,
+        "bell",
+        0.089,
+        -0.37
+      ],
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 950,
+    "frames": 62,
+    "speech": 1.9074,
+    "subtitle": "Change that width to a hundred percent,"
+  },
+  {
+    "stage": "reveal",
+    "say": "and the whole button fits.",
+    "caption": "and the *whole*/button fits.",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "fixed",
+    "other": "poster",
+    "cues": [
+      [
+        0.56,
+        "snap",
+        0.16,
+        0.46
+      ]
+    ],
+    "seconds": 1.94,
+    "width": 1.31,
+    "start": 1012,
+    "frames": 58,
+    "speech": 1.3316,
+    "cut": "blur",
+    "subtitle": "and the whole button fits."
+  },
+  {
+    "stage": "number",
+    "say": "Second, Codex resume.",
+    "caption": "Second,/*codex resume*",
+    "speed": 1.07,
+    "hold": 4,
+    "num": 2,
+    "command": "resume",
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "seconds": 1.85,
+    "width": 1.31,
+    "start": 1070,
+    "frames": 56,
+    "speech": 1.285,
+    "sizes": [
+      108,
+      145
+    ],
+    "marks": [
+      0,
+      0.42,
+      0.76
+    ],
+    "subtitle": "Second, Codex resume."
+  },
+  {
+    "stage": "interrupt",
+    "say": "Say you close the terminal before you finish.",
+    "caption": "Say you close/the *terminal* before/you finish.",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "codex -i bug.png",
+    "cues": [
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ],
+      [
+        0.92,
+        "snap",
+        0.18,
+        0.43
+      ]
+    ],
+    "width": 1.31,
+    "start": 1126,
+    "frames": 64,
+    "speech": 1.9976,
+    "subtitle": "Say you close the terminal before you finish."
+  },
+  {
+    "stage": "question",
+    "say": "Do you have to explain the whole thing again?",
+    "caption": "Do you have to/explain the *whole*/thing *again?*",
+    "speed": 1.07,
+    "hold": 4,
+    "sizes": [
+      112,
+      123,
+      143
+    ],
+    "italic": 2,
+    "cues": [],
+    "width": 1.31,
+    "start": 1190,
+    "frames": 65,
+    "speech": 2.0058,
+    "cut": "whip",
+    "subtitle": "Do you have to explain the whole thing again?"
+  },
+  {
+    "stage": "type",
+    "say": "No. Go back to the project folder.",
+    "caption": "*No.* Go back to/the *project folder.*",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "cd ticket-shop",
+    "asset": "fixed",
+    "cues": [
+      [
+        0.24,
+        "snap",
+        0.05,
+        0.24
+      ],
+      [
+        0.328,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.416,
+        "key",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.504,
+        "snap",
+        0.083,
+        -0.24
+      ],
+      [
+        0.592,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        0.72,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.808,
+        "snap",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.896,
+        "key",
+        0.083,
+        -0.24
+      ],
+      [
+        0.984,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        1.072,
+        "snap",
+        0.061,
+        -0.24
+      ],
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 1255,
+    "frames": 57,
+    "speech": 1.7432,
+    "subtitle": "No. Go back to the project folder.",
+    "tab": "project"
+  },
+  {
+    "stage": "terminal",
+    "say": "Run Codex resume to pick a saved session.",
+    "caption": "Run *codex resume*/to pick a *saved session.*",
+    "speed": 1.07,
+    "hold": 4,
+    "file": "resume",
+    "focus": "--last",
+    "chip": "codex resume",
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.72,
+        "key",
+        0.17,
+        -0.41
+      ]
+    ],
+    "width": 1.31,
+    "start": 1312,
+    "frames": 69,
+    "speech": 2.1418,
+    "subtitle": "Run Codex resume to pick a saved session."
+  },
+  {
+    "stage": "last",
+    "say": "Or add dash dash last, to reopen the most recent session in this folder.",
+    "caption": "Or add *--last*/to reopen the most/*recent one.*",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "codex resume --last",
+    "cues": [
+      [
+        0.67,
+        "bell",
+        0.089,
+        -0.37
+      ],
+      [
+        0.24,
+        "snap",
+        0.05,
+        0.24
+      ],
+      [
+        0.328,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.416,
+        "key",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.504,
+        "snap",
+        0.083,
+        -0.24
+      ],
+      [
+        0.592,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        0.72,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.808,
+        "snap",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.896,
+        "key",
+        0.083,
+        -0.24
+      ],
+      [
+        0.984,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        1.072,
+        "snap",
+        0.061,
+        -0.24
+      ]
+    ],
+    "width": 1.31,
+    "start": 1381,
+    "frames": 121,
+    "speech": 3.8813,
+    "marks": [
+      0,
+      0.19,
+      0.53,
+      1.45,
+      1.6,
+      2.01,
+      2.2,
+      2.35,
+      2.69
+    ],
+    "subtitle": "Or add --last to reopen the most recent session in this folder.",
+    "chip": "--last"
+  },
+  {
+    "stage": "timeline",
+    "say": "Pick up the conversation right where you left off.",
+    "caption": "Pick up the/*conversation* right/where you left off.",
+    "speed": 1.07,
+    "hold": 4,
+    "items": [
+      "Screenshot",
+      "Chat",
+      "The fix"
+    ],
+    "asset": "fixed",
+    "cues": [
+      [
+        0.25,
+        "pop",
+        0.098,
+        -0.52
+      ],
+      [
+        0.71,
+        "pop",
+        0.098,
+        0.0
+      ],
+      [
+        1.17,
+        "pop",
+        0.098,
+        0.52
+      ],
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 1502,
+    "frames": 79,
+    "speech": 2.4855,
+    "cut": "blur",
+    "subtitle": "Pick up the conversation right where you left off.",
+    "span": 1.83
+  },
+  {
+    "stage": "bridge",
+    "say": "Now comes the command I use before I commit.",
+    "caption": "Now comes the/command I use/*before I commit.*",
+    "speed": 1.07,
+    "hold": 4,
+    "pill": 2,
+    "sizes": [
+      112,
+      116,
+      111
+    ],
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        1.24,
+        "pop",
+        0.115,
+        0.27
+      ]
+    ],
+    "width": 1.31,
+    "start": 1581,
+    "frames": 74,
+    "speech": 2.3303,
+    "cut": "blur",
+    "subtitle": "Now comes the command I use before I commit."
+  },
+  {
+    "stage": "number",
+    "say": "Third, Codex review.",
+    "caption": "Third,/*codex review*",
+    "speed": 1.07,
+    "hold": 4,
+    "num": 3,
+    "command": "review",
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "seconds": 1.85,
+    "width": 1.31,
+    "start": 1655,
+    "frames": 56,
+    "speech": 1.3211,
+    "sizes": [
+      108,
+      145
+    ],
+    "marks": [
+      0,
+      0.42,
+      0.76
+    ],
+    "subtitle": "Third, Codex review."
+  },
+  {
+    "stage": "type",
+    "say": "Run Codex review with the uncommitted flag.",
+    "caption": "Run *codex review*/with the *uncommitted*/flag.",
+    "speed": 1.07,
+    "hold": 4,
+    "command": "codex review --uncommitted",
+    "asset": "fixed",
+    "cues": [
+      [
+        0.24,
+        "snap",
+        0.05,
+        0.24
+      ],
+      [
+        0.328,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.416,
+        "key",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.504,
+        "snap",
+        0.083,
+        -0.24
+      ],
+      [
+        0.592,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        0.72,
+        "key",
+        0.061,
+        -0.24
+      ],
+      [
+        0.808,
+        "snap",
+        0.07200000000000001,
+        0.24
+      ],
+      [
+        0.896,
+        "key",
+        0.083,
+        -0.24
+      ],
+      [
+        0.984,
+        "key",
+        0.05,
+        0.24
+      ],
+      [
+        1.072,
+        "snap",
+        0.061,
+        -0.24
+      ],
+      [
+        -0.13,
+        "swipe",
+        0.165,
+        -0.51
+      ]
+    ],
+    "width": 1.31,
+    "start": 1711,
+    "frames": 80,
+    "speech": 2.5276,
+    "subtitle": "Run codex review with the --uncommitted flag."
+  },
+  {
+    "stage": "terminal",
+    "say": "That includes staged files, unstaged changes, and even untracked files.",
+    "caption": "What gets/*reviewed?*",
+    "speed": 1.07,
+    "hold": 4,
+    "file": "review",
+    "focus": "--uncommitted",
+    "chip": "--uncommitted",
+    "items": [
+      "Staged files",
+      "Unstaged changes",
+      "Untracked files"
+    ],
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.72,
+        "key",
+        0.17,
+        -0.41
+      ]
+    ],
+    "width": 1.31,
+    "start": 1791,
+    "frames": 131,
+    "speech": 4.2146,
+    "subtitle": "That includes staged files, unstaged changes, and even untracked files.",
+    "span": 0.85
+  },
+  {
+    "stage": "question",
+    "say": "But a code review can still miss a visual bug.",
+    "caption": "But a *code review*/can still miss a/*visual bug.*",
+    "speed": 1.07,
+    "hold": 4,
+    "sizes": [
+      110,
+      116,
+      149
+    ],
+    "italic": 2,
+    "cues": [],
+    "width": 1.31,
+    "start": 1922,
+    "frames": 71,
+    "speech": 2.2318,
+    "cut": "blur",
+    "subtitle": "But a code review can still miss a visual bug."
+  },
+  {
+    "stage": "compare",
+    "say": "So check the same screen at the same width.",
+    "caption": "So check the/*same screen* at the/*same width.*",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "fixed",
+    "other": "poster",
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ]
+    ],
+    "width": 1.31,
+    "start": 1993,
+    "frames": 63,
+    "speech": 1.9605,
+    "subtitle": "So check the same screen at the same width."
+  },
+  {
+    "stage": "detail",
+    "say": "Can you see the entire button now?",
+    "caption": "Can you see the/*entire button* now?",
+    "speed": 1.07,
+    "hold": 4,
+    "asset": "fixed",
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        0.56,
+        "snap",
+        0.16,
+        0.46
+      ]
+    ],
+    "width": 1.31,
+    "start": 2056,
+    "frames": 55,
+    "speech": 1.6854,
+    "cut": "whip",
+    "subtitle": "Can you see the entire button now?"
+  },
+  {
+    "stage": "recap",
+    "say": "Save these three commands for your next project.",
+    "caption": "Save these/*three commands*",
+    "speed": 1.07,
+    "hold": 4,
+    "items": [
+      "codex -i bug.png",
+      "codex resume --last",
+      "codex review --uncommitted"
+    ],
+    "cues": [
+      [
+        0.025,
+        "drop",
+        0.21,
+        -0.4
+      ],
+      [
+        0.28,
+        "snap",
+        0.115,
+        0.54
+      ],
+      [
+        0.25,
+        "pop",
+        0.098,
+        -0.52
+      ],
+      [
+        0.71,
+        "pop",
+        0.098,
+        0.0
+      ],
+      [
+        1.17,
+        "pop",
+        0.098,
+        0.52
+      ]
+    ],
+    "seconds": 3.65,
+    "width": 1.31,
+    "start": 2111,
+    "frames": 110,
+    "speech": 2.3809,
+    "marks": [
+      0,
+      0.34,
+      0.49,
+      0.88
+    ],
+    "subtitle": "Save these three commands for your next project."
+  },
+  {
+    "stage": "outro",
+    "say": "Show the bug. Pick up the work. Review the change.",
+    "caption": "*Show* the bug./*Pick up* the work./*Review* the change.",
+    "speed": 1.07,
+    "hold": 19,
+    "sizes": [
+      103,
+      103,
+      103
+    ],
+    "cues": [
+      [
+        -0.205,
+        "lift",
+        0.185,
+        0.76
+      ],
+      [
+        1.56,
+        "bell",
+        0.13,
+        0.41
+      ]
+    ],
+    "width": 1.31,
+    "start": 2221,
+    "frames": 83,
+    "speech": 2.1141,
+    "marks": [
+      0,
+      0.2,
+      0.31,
+      0.74,
+      0.96,
+      1.09,
+      1.2,
+      1.48,
+      1.8,
+      1.95
+    ],
+    "subtitle": "Show the bug. Pick up the work. Review the change."
+  }
+]

@@ -1,0 +1,39 @@
+# FrameLilt
+
+An agent skill for making narrated vertical software explainers. FrameLilt combines animated typography, original illustration, close-ups of real output, music and timed effects. The local renderer produces an MP4, captions and editable source files.
+
+![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
+
+## Install
+
+```sh
+npx skills add SAKTHIVEL280/Framelilt --skill framelilt
+```
+
+For manual installation, copy the entire [framelilt](framelilt) folder into your project's `.agents/skills/` or Claude Code's `.claude/skills/`. Restart your agent or point it directly at [SKILL.md](framelilt/SKILL.md). Choose only one installation method.
+
+## Try it
+
+> Use FrameLilt to make a 20-second vertical tutorial about recovering a closed browser tab. Show the loss, animate the shortcut, verify the recovery, and hold the shortcut on the final frame. Render and inspect the film. Include captions and editable files.
+
+## Replay a sample from this repository
+
+Install Python 3.12 and FFmpeg with ffprobe. In a Unix shell run
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install 'numpy>=2,<3' 'Pillow>=11,<14'
+python framelilt/scripts/produce.py doctor
+python framelilt/scripts/produce.py demo replay-git --example git-switch
+```
+
+Open `replay-git/film.mp4`. The samples include narration and run offline after setup. For new speech use local recordings or install `framelilt/requirements.txt` and download the Kokoro weights on first use. No paid rendering service is required.
+
+[Longer Codex example](framelilt/examples/commands/proof.jpg) · [Setup and replay guide](framelilt/references/transfer.md) · [Production guide](framelilt/references/studio.md)
+
+## Beta status and credits
+
+Tested with Codex. The plugin passed Antigravity's strict package validation. Creative results vary by agent. In-app execution in Antigravity, OpenCode and Claude Code remains unverified.
+
+The examples include Codex CLI help output, Git output and synthesized Kokoro narration via Moonshine Voice. Font notices accompany [Noto](framelilt/assets/OFL.txt) and [Adwaita](framelilt/assets/Adwaita-OFL.txt). No third-party reference videos or their soundtracks are bundled. No project-wide license has been selected.

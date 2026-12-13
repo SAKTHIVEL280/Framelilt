@@ -1,0 +1,1564 @@
+[
+  {
+    "say": "You set the quantity to zero.",
+    "caption": "You set the/*quantity* to/*zero.*",
+    "art": "cart",
+    "value": "0",
+    "cues": [
+      [
+        0,
+        "land",
+        0.19,
+        0
+      ],
+      [
+        1.05,
+        "key",
+        0.14,
+        0.3
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ],
+      [
+        1.05,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "marks": [
+      0,
+      0.16,
+      0.31,
+      0.43,
+      0.88,
+      1.04
+    ],
+    "push": 0.055,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1
+  },
+  {
+    "say": "So why are you still paying for one?",
+    "caption": "So why are you/still paying for/*one?*",
+    "art": "cart",
+    "value": "1",
+    "cues": [
+      [
+        0,
+        "pop",
+        0.18,
+        0.4
+      ],
+      [
+        0.2,
+        "land",
+        0.13,
+        0
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "marks": [
+      0,
+      0.19,
+      0.4,
+      0.51,
+      0.72,
+      1.04,
+      1.32,
+      1.48
+    ],
+    "push": 0.025,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1
+  },
+  {
+    "say": "I’m Codex, a coding agent from Open A I.",
+    "caption": "I’m *Codex,* a/coding agent/from *OpenAI.*",
+    "art": "hero",
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.19,
+        -0.2
+      ],
+      [
+        0,
+        "land",
+        0.23,
+        0
+      ],
+      [
+        0.47,
+        "bell",
+        0.067,
+        0.4
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.09,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "My command line interface runs right in your terminal.",
+    "caption": "My *command line*/interface runs right/in your *terminal.*",
+    "art": "terminal",
+    "title": "shop  —  zsh",
+    "rows": [
+      "$ codex",
+      ">_ Codex",
+      "› Ask anything…"
+    ],
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.14,
+        0.2
+      ],
+      [
+        0.31,
+        "key",
+        0.11,
+        0
+      ],
+      [
+        0.42,
+        "key",
+        0.12,
+        0
+      ],
+      [
+        0.51,
+        "key",
+        0.1,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.092,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "Let me show you how to turn a bug report into a test.",
+    "caption": "Let me show you/how to turn a/*bug report* into a *test.*",
+    "art": "steps",
+    "footer": "Codex CLI",
+    "push": 0.087,
+    "speed": 1.02,
+    "rows": [
+      "Bug report",
+      "Test",
+      "Fix"
+    ],
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ],
+      [
+        0.52,
+        "pop",
+        0.09,
+        -0.44
+      ],
+      [
+        1.03,
+        "pop",
+        0.105,
+        0.56
+      ]
+    ],
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "Open your project folder and type Codex.",
+    "caption": "Open your *project*/folder and type/*codex.*",
+    "art": "terminal",
+    "footer": "Codex CLI",
+    "push": -0.09,
+    "speed": 1.02,
+    "rows": [
+      "$ cd shop",
+      "$ codex"
+    ],
+    "cues": [
+      [
+        -0.2,
+        "lift",
+        0.165,
+        0.85
+      ],
+      [
+        0.06,
+        "key",
+        0.16,
+        -0.7
+      ],
+      [
+        0.21,
+        "key",
+        0.13,
+        0.45
+      ]
+    ],
+    "title": "Terminal",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "You could just say, fix my cart.",
+    "caption": "You could just/say, *fix my cart.*",
+    "art": "prompt",
+    "footer": "Codex CLI",
+    "push": 0.103,
+    "speed": 1.02,
+    "rows": [
+      "Fix my cart."
+    ],
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ]
+    ],
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "But how would you know if I fixed the right thing?",
+    "caption": "But how would you/know if I fixed/the *right thing?*",
+    "art": "text",
+    "footer": "Codex CLI",
+    "push": 0,
+    "speed": 1.02,
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ]
+    ],
+    "paper": "#f2f2f2",
+    "lift": 72,
+    "type_size": 127,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1
+  },
+  {
+    "say": "Give me two things. What happened, and what you expected.",
+    "caption": "Give me *two things.*/What happened and/what you *expected.*",
+    "art": "table",
+    "footer": "Codex CLI",
+    "push": 0.087,
+    "speed": 1.02,
+    "rows": [
+      [
+        "Actual",
+        "$18.00"
+      ],
+      [
+        "Expected",
+        "$0.00"
+      ]
+    ],
+    "cues": [
+      [
+        0.0,
+        "key",
+        0.12,
+        0.54
+      ],
+      [
+        0.41,
+        "key",
+        0.12,
+        -0.54
+      ]
+    ],
+    "title": "Quantity = 0",
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.115,
+    "ink": 1
+  },
+  {
+    "say": "Here's the prompt I'd start with.",
+    "caption": "Here’s the *prompt*/I’d start with.",
+    "art": "text",
+    "cues": [
+      [
+        -0.12,
+        "swipe",
+        0.11,
+        0
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0,
+    "paper": "#f2f2f2",
+    "lift": 72,
+    "type_size": 127,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1
+  },
+  {
+    "say": "Find out why zero turns into one.",
+    "caption": "Find out why/*zero* turns/into *one.*",
+    "art": "prompt",
+    "rows": [
+      "Find out why zero",
+      "turns into one."
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.14,
+        -0.2
+      ],
+      [
+        0.14,
+        "key",
+        0.09,
+        0.1
+      ],
+      [
+        0.26,
+        "key",
+        0.11,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.06,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "Write a failing test before you fix it.",
+    "caption": "Write a/*failing test*/*before* you fix it.",
+    "art": "prompt",
+    "rows": [
+      "Find out why zero",
+      "turns into one.",
+      "Write a failing test",
+      "before you fix it."
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.15,
+        0.3
+      ],
+      [
+        0.15,
+        "key",
+        0.13,
+        0
+      ],
+      [
+        0.24,
+        "key",
+        0.1,
+        -0.2
+      ],
+      [
+        0.21,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": -0.06,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1
+  },
+  {
+    "say": "I can read the project files and run that test.",
+    "caption": "I can read the/*project files*/and *run that test.*",
+    "art": "tree",
+    "rows": [
+      "cart.mjs",
+      "test.mjs"
+    ],
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.15,
+        0
+      ],
+      [
+        0.48,
+        "pop",
+        0.1,
+        -0.5
+      ],
+      [
+        0.72,
+        "pop",
+        0.1,
+        0.5
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.075,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "In this example, the test fails.",
+    "caption": "In this example,/the *test fails.*",
+    "art": "terminal",
+    "title": "shop  —  node",
+    "rows": [
+      "$ node test.mjs",
+      "expected: 0",
+      "actual:   1",
+      "× AssertionError"
+    ],
+    "cues": [
+      [
+        0,
+        "land",
+        0.18,
+        0
+      ],
+      [
+        1.18,
+        "key",
+        0.15,
+        0
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ],
+      [
+        1.03,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.095,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "Look at the function that decides how many mugs to charge for.",
+    "caption": "Look at the *function*/that decides how/many mugs to charge for.",
+    "art": "terminal",
+    "footer": "Codex CLI",
+    "push": 0.103,
+    "speed": 1.02,
+    "rows": [
+      "function quantity(qty) {",
+      "  return qty || 1;",
+      "}"
+    ],
+    "cues": [
+      [
+        -0.2,
+        "lift",
+        0.165,
+        0.85
+      ],
+      [
+        0.06,
+        "key",
+        0.16,
+        -0.7
+      ],
+      [
+        0.21,
+        "key",
+        0.13,
+        0.45
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ]
+    ],
+    "title": "cart.mjs",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "And these two little bars are why.",
+    "caption": "And *these two*/little *bars*/are why.",
+    "art": "code",
+    "rows": [
+      "qty ",
+      "||",
+      " 1"
+    ],
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.17,
+        0.2
+      ],
+      [
+        0.68,
+        "pop",
+        0.12,
+        0
+      ],
+      [
+        0.61,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.1,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "exit": true,
+    "ink": 1
+  },
+  {
+    "say": "In JavaScript, zero counts as false here.",
+    "caption": "In *JavaScript,*/zero counts as/*false* here.",
+    "art": "code",
+    "rows": [
+      "0 ",
+      "||",
+      " 1"
+    ],
+    "result": "1",
+    "cues": [
+      [
+        0,
+        "key",
+        0.14,
+        -0.5
+      ],
+      [
+        1.25,
+        "land",
+        0.14,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.065,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "ink": 1,
+    "enter": true,
+    "pan_in": true
+  },
+  {
+    "say": "So the checkout uses the default value of one.",
+    "caption": "So the checkout/uses the *default*/value of *one.*",
+    "art": "cart",
+    "value": "1",
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.15,
+        0
+      ],
+      [
+        0.2,
+        "pop",
+        0.12,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "push": 0.025,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "That makes sense if you never picked a quantity.",
+    "caption": "That makes sense/if you *never picked*/a quantity.",
+    "art": "table",
+    "footer": "Codex CLI",
+    "push": 0.103,
+    "speed": 1.02,
+    "rows": [
+      [
+        "Missing",
+        "1 mug"
+      ],
+      [
+        "Zero",
+        "1 mug"
+      ]
+    ],
+    "cues": [
+      [
+        0.0,
+        "key",
+        0.12,
+        0.54
+      ],
+      [
+        0.41,
+        "key",
+        0.12,
+        -0.54
+      ]
+    ],
+    "title": "Original behavior",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "error": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "exit": true,
+    "ink": 1,
+    "enter": true,
+    "pan_in": true
+  },
+  {
+    "say": "But typing zero is a choice. It means take the mug out.",
+    "caption": "But typing *zero* is/a choice. It means/take the *mug out.*",
+    "art": "text",
+    "footer": "Codex CLI",
+    "push": 0,
+    "speed": 1.02,
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ]
+    ],
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 72,
+    "type_size": 127,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1
+  },
+  {
+    "say": "I changed those bars to two question marks.",
+    "caption": "I changed those/bars to *two*/*question marks.*",
+    "art": "diff",
+    "rows": [
+      "−  qty || 1",
+      "+  qty ?? 1"
+    ],
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.13,
+        0
+      ],
+      [
+        1.1,
+        "key",
+        0.16,
+        0
+      ],
+      [
+        1.24,
+        "key",
+        0.14,
+        0.25
+      ],
+      [
+        1.12,
+        "snap",
+        0.17,
+        -0.71
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ]
+    ],
+    "footer": "Codex CLI",
+    "marks": [
+      0,
+      0.15,
+      0.49,
+      0.71,
+      0.99,
+      1.12,
+      1.38,
+      1.87
+    ],
+    "push": 0.06,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "Now, only null or undefined triggers the default.",
+    "caption": "Now, only *null* or/*undefined* triggers/the default.",
+    "art": "code",
+    "rows": [
+      "null ",
+      "??",
+      " 1"
+    ],
+    "result": "1",
+    "cues": [
+      [
+        0,
+        "pop",
+        0.13,
+        0
+      ],
+      [
+        1.25,
+        "key",
+        0.1,
+        0.2
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.08,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "Zero stays zero.",
+    "caption": "*Zero* stays *zero.*",
+    "art": "code",
+    "rows": [
+      "0 ",
+      "??",
+      " 1"
+    ],
+    "result": "0",
+    "cues": [
+      [
+        0,
+        "land",
+        0.14,
+        0
+      ],
+      [
+        0.83,
+        "bell",
+        0.09,
+        0.2
+      ]
+    ],
+    "seconds": 1.85,
+    "footer": "Codex CLI",
+    "push": 0.08,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "I ran the tests again.",
+    "caption": "I ran the/*tests again.*",
+    "art": "terminal",
+    "title": "shop  —  node",
+    "rows": [
+      "$ node test.mjs",
+      "0          → 0",
+      "undefined  → 1",
+      "3          → 3"
+    ],
+    "cues": [
+      [
+        0,
+        "key",
+        0.16,
+        0
+      ],
+      [
+        0.35,
+        "key",
+        0.09,
+        -0.3
+      ],
+      [
+        0.62,
+        "key",
+        0.09,
+        0.3
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0.095,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "exit": true,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "All three passed.",
+    "caption": "*All three* passed.",
+    "art": "pass",
+    "cues": [
+      [
+        0,
+        "land",
+        0.18,
+        0
+      ],
+      [
+        0.1,
+        "bell",
+        0.12,
+        0.3
+      ],
+      [
+        0.135,
+        "drop",
+        0.185,
+        -0.77
+      ]
+    ],
+    "seconds": 1.7,
+    "footer": "Codex CLI",
+    "push": -0.08,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "ink": 1,
+    "enter": true,
+    "pan_in": true
+  },
+  {
+    "say": "And the total? Zero dollars.",
+    "caption": "And the total?/*Zero dollars.*",
+    "art": "cart",
+    "value": "fixed",
+    "cues": [
+      [
+        -0.16,
+        "swipe",
+        0.16,
+        0
+      ],
+      [
+        1,
+        "pop",
+        0.14,
+        0.15
+      ],
+      [
+        1.1,
+        "bell",
+        0.07,
+        -0.4
+      ],
+      [
+        1.05,
+        "snap",
+        0.17,
+        -0.71
+      ]
+    ],
+    "footer": "Codex CLI",
+    "exit": true,
+    "marks": [
+      0,
+      0.16,
+      0.28,
+      0.95,
+      1.21
+    ],
+    "push": 0.046,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1
+  },
+  {
+    "say": "Here’s the part I’d check before keeping the change.",
+    "caption": "Here’s the part/I’d *check before*/keeping the change.",
+    "art": "hero",
+    "footer": "Codex CLI",
+    "push": 0.103,
+    "speed": 1.02,
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ]
+    ],
+    "name": "Review",
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "Run git diff to see which lines actually changed.",
+    "caption": "Run *git diff* to see/which lines *actually*/changed.",
+    "art": "terminal",
+    "footer": "Codex CLI",
+    "push": -0.064,
+    "speed": 1.02,
+    "rows": [
+      "$ git diff",
+      "- return qty || 1;",
+      "+ return qty ?? 1;"
+    ],
+    "cues": [
+      [
+        -0.2,
+        "lift",
+        0.165,
+        0.85
+      ],
+      [
+        0.06,
+        "key",
+        0.16,
+        -0.7
+      ],
+      [
+        0.21,
+        "key",
+        0.13,
+        0.45
+      ]
+    ],
+    "title": "Unstaged changes",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "exit": true,
+    "ink": 1,
+    "enter": true,
+    "pan_in": true
+  },
+  {
+    "say": "Then try to break the fix with one more case.",
+    "caption": "Then try to *break*/the fix with *one*/more case.",
+    "art": "text",
+    "footer": "Codex CLI",
+    "push": 0,
+    "speed": 1.02,
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ]
+    ],
+    "paper": "#f2f2f2",
+    "lift": 72,
+    "type_size": 127,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1
+  },
+  {
+    "say": "What happens when the store sends null?",
+    "caption": "What happens/when the store/sends *null?*",
+    "art": "code",
+    "footer": "Codex CLI",
+    "push": -0.09,
+    "speed": 1.02,
+    "rows": [
+      "null ",
+      "??",
+      " 1"
+    ],
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ]
+    ],
+    "result": "1",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1
+  },
+  {
+    "say": "I checked that too. It still defaults to one.",
+    "caption": "I checked that too./It *still defaults*/to one.",
+    "art": "table",
+    "footer": "Codex CLI",
+    "push": 0.103,
+    "speed": 1.02,
+    "rows": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "undefined",
+        "1"
+      ],
+      [
+        "null",
+        "1"
+      ]
+    ],
+    "cues": [
+      [
+        0.0,
+        "key",
+        0.12,
+        0.54
+      ],
+      [
+        0.41,
+        "key",
+        0.12,
+        -0.54
+      ],
+      [
+        0.82,
+        "key",
+        0.12,
+        0.54
+      ],
+      [
+        1.23,
+        "key",
+        0.12,
+        -0.54
+      ]
+    ],
+    "title": "Input                    Output",
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "punch": 0.155,
+    "ink": 1
+  },
+  {
+    "say": "And if you close your terminal halfway through a fix,",
+    "caption": "And if you close/your *terminal*/halfway through a fix,",
+    "art": "hero",
+    "footer": "Codex CLI",
+    "push": -0.064,
+    "speed": 1.02,
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ],
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.74
+      ]
+    ],
+    "name": "Codex CLI",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "type Codex resume to pick a previous session.",
+    "caption": "type *codex resume*/to pick a *previous*/session.",
+    "art": "terminal",
+    "footer": "Codex CLI",
+    "push": 0.087,
+    "speed": 1.02,
+    "rows": [
+      "$ codex resume"
+    ],
+    "cues": [
+      [
+        -0.2,
+        "lift",
+        0.165,
+        0.85
+      ],
+      [
+        0.06,
+        "key",
+        0.16,
+        -0.7
+      ],
+      [
+        0.21,
+        "key",
+        0.13,
+        0.45
+      ]
+    ],
+    "title": "Terminal",
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.155,
+    "exit": true,
+    "ink": 1
+  },
+  {
+    "say": "You can pick up where you left off.",
+    "caption": "You can *pick up*/where you left off.",
+    "art": "steps",
+    "footer": "Codex CLI",
+    "push": -0.09,
+    "speed": 1.02,
+    "rows": [
+      "Resume",
+      "Review",
+      "Test"
+    ],
+    "cues": [
+      [
+        0.02,
+        "drop",
+        0.16,
+        0.52
+      ],
+      [
+        -0.135,
+        "swipe",
+        0.12,
+        -0.42
+      ],
+      [
+        0.52,
+        "pop",
+        0.09,
+        -0.44
+      ],
+      [
+        1.03,
+        "pop",
+        0.105,
+        0.56
+      ]
+    ],
+    "exit": true,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 0,
+    "ink": 1,
+    "enter": true,
+    "pan_in": true
+  },
+  {
+    "say": "Next time you ask me to fix a bug,",
+    "caption": "Next time you/ask me to/*fix a bug,*",
+    "art": "hero",
+    "cues": [
+      [
+        -0.12,
+        "swipe",
+        0.11,
+        0
+      ],
+      [
+        0,
+        "land",
+        0.17,
+        0
+      ],
+      [
+        -0.215,
+        "lift",
+        0.2,
+        0.86
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": -0.075,
+    "paper": "#f2f2f2",
+    "lift": 58,
+    "enter": true,
+    "type_size": 108,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "punch": 0.115,
+    "ink": 1,
+    "pan_in": true
+  },
+  {
+    "say": "ask me to prove it fails first.",
+    "caption": "ask me to *prove*/it *fails first.*",
+    "art": "text",
+    "hold": 25,
+    "cues": [
+      [
+        0,
+        "key",
+        0.15,
+        -0.2
+      ],
+      [
+        1.2,
+        "bell",
+        0.09,
+        0.3
+      ]
+    ],
+    "footer": "Codex CLI",
+    "push": 0,
+    "paper": "#f2f2f2",
+    "lift": 72,
+    "type_size": 127,
+    "line_width": 950,
+    "lead": 0.125,
+    "width": 1.34,
+    "settle": 4,
+    "ink": 1
+  }
+]
