@@ -1,6 +1,6 @@
 # Studio production guide
 
-The [sample project](../examples/commands/story.json) includes all the inputs for a full render. Copy its directory to a writable project, then replace the examples with the subject's own material. Use original graphics, recordings and copy. Do not reuse a reference channel's watermark.
+The [sample project](../examples/commands/story.json) includes all the inputs for a full render. Copy its directory to a writable project, then replace the examples with the subject's own material. Use original graphics, recordings and copy. Keep branding specific to the project.
 
 ## Project
 

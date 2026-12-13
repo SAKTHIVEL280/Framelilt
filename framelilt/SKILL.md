@@ -1,11 +1,11 @@
 ---
 name: framelilt
-description: Direct and render original InsiderForce-style software Shorts with kinetic typography, custom animated graphics, screen close-ups, verified terminal demos, narration, music and synchronized effects. Use for a storyboard, production-ready project, or finished vertical MP4.
+description: Direct and render original vertical software explainers on an off-white canvas with kinetic typography, custom animated graphics, screen close-ups, verified terminal demos, narration, music and synchronized effects. Use for a storyboard, production-ready project, or finished vertical MP4.
 ---
 
 # FrameLilt — Produce a kinetic software explainer
 
-Deliver a playable MP4, captions and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and inspect the two samples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
+Deliver a playable MP4, captions and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and [motion and sound direction](references/direction.md) and inspect the two samples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
 
 |Study|What to carry into the new film|
 |---|---|
@@ -18,7 +18,7 @@ Deliver a playable MP4, captions and editable sources. Everything below resolves
 2. Write the hook and the proof as a pair. Show the visual problem by about second two. Use a short line of regular type, a larger bold noun, and one reversed phrase when appropriate. The payoff returns to the same framing so viewers can compare.
 3. Choose one object with a recognizable silhouette. Draw it with Pillow or SVG, or use an authorized cutout. Animate its parts, move it into the next scene, then show its changed state. Create the artwork even if the user only supplies a topic. For a new subject use [the shot recipes](references/recipes.md). Generic text cards alone rarely explain a process.
 4. Make the composition change with the argument. Alternate words above and below evidence, zoom into one detail, draw a connector, then leave a quiet reading beat. Keep the product, filenames, options, units and actions consistent. End on a frame worth saving.
-5. Time narration first. Enter marks for critical words and cue the click, landing or sweep to the object. Avoid a sound on every word. Use accurate subtitles for abbreviated captions. See [reference observations and no-cost asset sources](references/direction.md).
+5. Time narration first. Enter marks for critical words and cue the click, landing or sweep to the object. Avoid a sound on every word. Use accurate subtitles for abbreviated captions. See [motion direction and no-cost asset sources](references/direction.md).
 
 ## Run locally
 
