@@ -456,16 +456,38 @@ def art_file(path, width, shadow):
     return shade(src) if shadow else src
 
 
-def pose(keys, t):
+def tangent(keys, i, axis):
+    """Monotone Hermite slope with rest at endpoints and direction changes."""
+    if i == 0 or i == len(keys) - 1:
+        return 0.0
+    a, b, c = keys[i - 1:i + 2]
+    h, k = b[0] - a[0], c[0] - b[0]
+    left, right = (b[axis] - a[axis]) / h, (c[axis] - b[axis]) / k
+    if left * right <= 0:
+        return 0.0
+    return 3 * (h + k) / ((2 * k + h) / left + (k + 2 * h) / right)
+
+
+def pose(keys, t, curve="smooth"):
+
     if t < keys[0][0]:
         return None
-    for start, end in zip(keys, keys[1:]):
+    for i, (start, end) in enumerate(zip(keys, keys[1:])):
         if end[0] <= start[0]:
             raise ValueError("Key times must increase")
         if t <= end[0]:
             v = (t - start[0]) / (end[0] - start[0])
             r = v * v * (3 - 2 * v)
-            return [a + (b - a) * r for a, b in zip(start[1:], end[1:])]
+            if curve == "soft":
+                r = v**3 * (10 + v * (6 * v - 15))
+            values = [a + (b - a) * r for a, b in zip(start[1:], end[1:])]
+            if curve == "flow":
+                dt = end[0] - start[0]
+                for j in range(len(values)):
+                    m = tangent(keys, i, j + 1)
+                    n = tangent(keys, i + 1, j + 1)
+                    values[j] += dt * v * (1 - v) * ((1 - v) * m - v * n)
+            return values
     return keys[-1][1:]
 
 
@@ -631,7 +653,7 @@ def stage_frame(b, base, words, t):
         for layer in b["layers"]:
             if t >= layer.get("until", length):
                 continue
-            v = pose(layer["keys"], t)
+            v = pose(layer["keys"], t, layer.get("curve", "smooth"))
             if v is None:
                 continue
             x, y, scale, angle, alpha = v

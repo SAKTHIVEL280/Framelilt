@@ -39,14 +39,14 @@ Each cues entry is [local seconds, effect, linear gain, pan]. Negative seconds l
 
 ## Build new shots
 
-Use custom layers to move one object through a change of scale, connect it to the next object and reveal the relevant detail. The following example needs assets/screen.png. A key is [seconds, center x, center y, scale, counterclockwise degrees, opacity]. Times increase. Keys interpolate smoothly. Each layer appears at its first key and holds its final pose. Order the layers from back to front. Set shadow to false for pre-shadowed artwork. grid 1 uses crosses and 2 adds dotted lines. Paths take four Bézier points. Ellipses take center and two radii.
+Use custom layers to move one object through a change of scale, connect it to the next object and reveal the relevant detail. The following example needs assets/screen.png. A key is [seconds, center x, center y, scale, counterclockwise degrees, opacity]. Times increase. The optional layer field curve accepts smooth (default), soft or flow. See [curve selection and matched cuts](finishing.md#choreograph-one-movement-at-a-time). Each layer appears at its first key and holds its final pose. Order the layers from back to front. Set shadow to false for pre-shadowed artwork. grid 1 uses crosses and 2 adds dotted lines. Paths take four Bézier points. Ellipses take center and two radii.
 
 ```json
 [
   {
     "stage":"sequence","seconds":2,"grid":1,"caption":"*Pick a date*","caption_y":1320,
     "layers":[
-      {"file":"screen.png","width":354,"keys":[[0,200,490,0.3,-12,0],[0.45,400,520,1,0,1],[2,410,510,1.03,0,1]]},
+      {"file":"screen.png","curve":"flow","width":354,"keys":[[0,200,490,0.3,-12,0],[0.45,400,520,1,0,1],[2,410,510,1.03,0,1]]},
       {"text":"May 24","keys":[[0.8,650,490,0.5,0,0],[1.18,777,687,1,0,1]]}
     ],
     "paths":[{"at":0.37,"duration":0.7,"points":[[590,210],[700,210],[920,440],[780,602]]}],

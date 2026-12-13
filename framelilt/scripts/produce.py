@@ -220,6 +220,8 @@ def validate(base, book, cfg, timed=False):
                         file(l["file"])
                     else:
                         require(l.get("text"), "each layer needs text or file")
+                    require(l.get("curve", "smooth") in ("smooth", "soft", "flow"),
+                            "layer curve must be smooth, soft or flow")
                     keys = l["keys"]
                     if "until" in l:
                         require(
@@ -247,6 +249,11 @@ def validate(base, book, cfg, timed=False):
             if timed:
                 words = typography(b)
                 end = b["frames"] / 30
+                if min(a.height for a, _, _, _, plate in words if not plate) < 120:
+                    print(f"Inspect beat {i + 1}: fitted caption below 60 px")
+                for shape in b.get("paths", []) + b.get("rings", []):
+                    if shape["at"] + shape["duration"] > end:
+                        print(f"Inspect beat {i + 1}: annotation interrupted by cut")
                 if "proof_at" in b:
                     require(0 <= b["proof_at"] < end, "proof_at outside beat")
                 for l in b.get("layers", []):

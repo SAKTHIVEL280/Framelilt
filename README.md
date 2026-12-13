@@ -4,6 +4,12 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 ![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
 
+## Beta 3
+
+Use continuous motion through waypoints or a softer stop for a close-up. The renderer also produces frame comparisons at each cut and a motion report for finding possible flashes, jumps and long holds.
+
+[Finishing guide](framelilt/references/finishing.md) · [Two-shot example](framelilt/examples/motion.json)
+
 ## Install
 
 ```sh

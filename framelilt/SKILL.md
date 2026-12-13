@@ -12,6 +12,12 @@ Deliver a playable MP4, captions and editable sources. Everything below resolves
 |[Codex proof](examples/commands/proof.jpg) · [story](examples/commands/story.json)|A typographic hook, product sticker, recurring corner motif, phone, precise crop, command entry, source highlight, fix, recap.|
 |[Git proof](examples/git-switch/proof.jpg) · [story](examples/git-switch/story.json) · [art generator](examples/git-switch/design.py)|An orange branch badge becomes a two-position switch. Its position is driven by verified Git state. Use the same idea of an object doing the explanatory work.|
 
+## Direct the film
+
+Use [the finishing guide](references/finishing.md) for the shot plan, type hierarchy, sound timing and final review. For a new film, storyboard the problem, action and proof before committing to the full script. Test the most demanding transition at phone size early. Reserve time to correct it before rendering the full film.
+
+For sequence layers, choose flow to pass through intermediate positions, soft for a controlled landing and smooth for distinct stops. Study [the matched cut example](examples/motion.json). Match the position of the subject across a cut when the viewer needs to follow it.
+
 ## Build for the brief
 
 1. Find the smallest surprising outcome and verify it. Save a screenshot, output file or original illustration. For software, run the example locally when possible. Remove personal data. Distinguish a reconstruction from a live capture.
@@ -38,6 +44,6 @@ The new project starts with an empty shot list. Fill it with the requested story
 
 ## Acceptance
 
-Review opening.jpg, every review-*.jpg, and the encoded motion at important transitions. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4 and captions.srt. Report reconstructions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
+Review opening.jpg, every review-*.jpg and cuts-*.jpg, and the encoded motion at important transitions. Inspect motion.json for flagged frames and mix levels. Use the [review procedure](references/finishing.md#read-the-encoded-review) to check each candidate. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4 and captions.srt. Report reconstructions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
 
 For older projects with an art field and no stage, use [the legacy format](references/format.md). Use stage for new work.
