@@ -12,7 +12,7 @@ for fname in ['framelilt.zip','framelilt-plugin.zip']:
         plugin=fname=='framelilt-plugin.zip'
         bundle(z,'framelilt','skills/' if plugin else '')
         if plugin:
-            meta=dict(name='framelilt',description='Render kinetic software tutorials with narrated demonstrations',version='3.0.0-beta.4')
+            meta=dict(name='framelilt',description='Render kinetic software tutorials with narrated demonstrations',version='3.0.0-beta.5')
             z.writestr('.claude-plugin/plugin.json',json.dumps(meta))
             z.writestr('plugin.json',json.dumps(dict(meta,logo='icon.png')))
             bio=BytesIO()

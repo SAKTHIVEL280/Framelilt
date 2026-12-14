@@ -36,6 +36,8 @@ Each cues entry is [local seconds, effect, linear gain, pan]. Negative seconds l
 |promise, timeline|Use three short items for the screenshot, history and review icons. timeline pulls the diagram into a phone. For unrelated subjects replace the artwork through sequence.|
 |recap|Provide three short commands in items. Allow at least 3.5 seconds.|
 |product, branch, ledger, editorial|Use [the visual styles guide](styles.md) for a close-up, animated diagram, comparison or monochrome cutout.|
+|cover|Build a [selectable thumbnail](covers.md) from cover.json. Hold it for at least a second.|
+|impact, waveform, replay|Use [timed contact, the actual recording or a miniature earlier scene](styles.md#make-the-video-demonstrate-its-own-claim).|
 |sequence|Animate custom cutouts, screenshots, labels, drawn paths and rings. See below.|
 
 ## Build new shots

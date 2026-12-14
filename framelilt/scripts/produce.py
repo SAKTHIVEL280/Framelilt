@@ -17,6 +17,7 @@ STAGES = set(
     "hook title bridge question outro number promise timeline phone inspect save attach type last interrupt prompt terminal diff repair detail ruler reveal compare recap sequence spotlight playback".split()
 )
 STAGES.update(scenes.STYLES)
+STAGES.add("cover")
 CUES = set("swipe key pop land bell snap drop lift".split())
 
 
@@ -138,6 +139,31 @@ def validate(base, book, cfg, timed=False):
                         name in CUES and -1 <= pan <= 1 and 0 <= gain <= 1,
                         "check effect name, gain and pan",
                     )
+            if "lead" in b:
+                require(0 <= b["lead"] <= 10 and (b.get("voice") or b.get("say")),
+                        "lead needs speech and 0–10 seconds")
+            if stage == "waveform":
+                require(b.get("say") or b.get("voice"), "waveform needs narration")
+            if stage == "impact":
+                at = b.get("at", .75)
+                require(.25 <= at <= 2, "set impact at 0.25–2 seconds")
+                if timed:
+                    require(at+.3 < b["frames"]/30, "hold the shot through impact")
+            if stage == "replay":
+                shot = b["shot"]
+                require(type(shot) is int and 1 <= shot <= i, "choose a previous shot, counting from 1")
+                source = book[shot-1]
+                require(source["stage"] != "replay", "do not nest replays")
+                require(0 < b.get("rate",1) <= 4 and b.get("offset",0) >= 0,
+                        "use a positive rate up to 4 and nonnegative offset")
+                if timed:
+                    require(b.get("offset",0) < source["frames"]/30, "offset exceeds source duration")
+            if stage == "cover":
+                import covers
+                covers.config(base)
+                if timed:
+                    require(b["frames"] >= 30, "hold the cover for at least one second")
+                    require(not b.get("cut"), "leave the selectable cover frame sharp")
             if stage in scenes.STYLES:
                 scenes.check(b, file, require, sans)
             if stage == "number":
@@ -299,7 +325,7 @@ def validate(base, book, cfg, timed=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "action", choices=["doctor", "new", "demo", "check", "voice", "proof", "render"]
+        "action", choices=["doctor", "new", "demo", "check", "voice", "cover", "proof", "render"]
     )
     parser.add_argument("project", type=Path, nargs="?")
     parser.add_argument("--name", default="Studio")
@@ -347,6 +373,10 @@ def main():
             print("Write the storyboard in", base / "story.json")
             return
         shutil.copytree(EXAMPLE.parent / args.example, base)
+    import covers
+    if args.action == "cover":
+        covers.variants(base)
+        return
     src = base / "story.json"
     cfg = read(base / "studio.json") if (base / "studio.json").exists() else {}
     book = read(src)
@@ -414,6 +444,7 @@ def main():
         "1",
         base / "opening.jpg",
     )
+    covers.export(base)
     sha = hashlib.sha256((base / "film.mp4").read_bytes()).hexdigest()
     print(base / "film.mp4", sha)
     if args.action == "demo":

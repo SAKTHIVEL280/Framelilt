@@ -9,6 +9,10 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
+# Scene modules must share this worker's project settings when executed as a script.
+if __name__ in ("__main__", "__mp_main__"):
+    sys.modules["studio"] = sys.modules[__name__]
+
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 from render import MONO, ROOT, blank, ease, font, label, place, pop, roundbox, shade
 from sound import FPS
@@ -210,7 +214,8 @@ def typography(b):
     i = 0
     for a, x, j, wt, plate, size in words:
         y = sum(heights[:j]) + heights[j] / 2 - sum(heights) / 2
-        at = wt / total * b.get("span", b["speech"] - 0.12)
+        lead = b.get("lead", 0)
+        at = lead + wt / total * b.get("span", b["speech"] - lead - 0.12)
         if "marks" in b:
             at = b["marks"][i]
         if not plate:
@@ -624,6 +629,9 @@ def playback(im, b, base, t):
 
 def stage_frame(b, base, words, t):
     stage = b["stage"]
+    if stage == "cover":
+        from covers import poster
+        return poster(base, t)
     length = b["frames"] / FPS
     u = t / length
     im = (
@@ -1036,6 +1044,8 @@ def work(args):
     global PROJECT, BLUE
     cfg = base / "studio.json"
     PROJECT = json.loads(cfg.read_text()) if cfg.is_file() else {}
+    badge.cache_clear()
+    logo.cache_clear()
     BLUE = PROJECT.get("accent", "#2465ee")
     if PROJECT.get("theme") != "codex":
         PROJECT.setdefault("credit", "")

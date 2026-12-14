@@ -4,7 +4,11 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 ![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
 
-## Beta 4
+## Beta 5
+
+Plan a [thumbnail inside the film](framelilt/references/covers.md), compare three designs and export the selected frame with its timestamp. Rendered projects without a cover receive a contrast-based candidate to inspect. Use [the motion recipes](framelilt/references/styles.md#make-the-video-demonstrate-its-own-claim) to demonstrate a sound cue, track the recorded waveform or replay an earlier shot on a phone.
+
+## Artwork and narration
 
 [Product, editorial, diagram and comparison layouts](framelilt/references/styles.md) · [Artwork sourcing and pronunciation checks](framelilt/references/identity.md)
 

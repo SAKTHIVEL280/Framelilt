@@ -59,7 +59,7 @@ def review(src):
             start = b["start"]
             end = start + b["frames"]
             print(i + 1, file=srt)
-            print(stamp(start), "-->", stamp(end), file=srt)
+            print(stamp(start + round(b.get("lead",0)*30)), "-->", stamp(end), file=srt)
             print(
                 b.get("subtitle", b["caption"].replace("*", "").replace("/", "\n")),
                 file=srt,

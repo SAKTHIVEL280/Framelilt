@@ -1,5 +1,3 @@
-Beta 4 adds a pronunciation dictionary, exact phoneme overrides, dry voice previews and optional local transcription. Brand projects support reviewed logo downloads, source notes and integrity checks. Four new scene layouts and a third offline replay demonstrate a visual explanation of pixel count.
+FrameLilt Beta 5 adds three thumbnail layouts, a cover shot and automatic extraction of a selectable frame and timestamp. New motion stages animate a landing, visualize recorded narration and replay an earlier shot inside a phone. A speech delay lets an action or sound play before its explanation.
 
-Use the asset and speech guide for optional model and SVG dependencies. No third-party logos are included in the new demonstration.
-
-Download **framelilt.zip** for manual skill installation or **framelilt-plugin.zip** for the plugin package. Use one installation method. See the README for setup and platform test coverage. SHA256SUMS covers both downloads.
+Choose framelilt.zip for the portable skill or framelilt-plugin.zip for the plugin. SHA256SUMS covers both archives.

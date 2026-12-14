@@ -5,7 +5,7 @@ description: Direct and render original vertical explainers for products, softwa
 
 # FrameLilt — Produce a kinetic software explainer
 
-Deliver a playable MP4, captions and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and [motion and sound direction](references/direction.md) and inspect the relevant examples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
+Deliver a playable MP4, captions, thumbnail, selection time and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and [motion and sound direction](references/direction.md) and inspect the relevant examples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
 
 |Study|What to carry into the new film|
 |---|---|
@@ -18,6 +18,8 @@ Deliver a playable MP4, captions and editable sources. Everything below resolves
 1. Follow [brand sourcing and voice checks](references/identity.md). Identify the actual products and publishers. Find, inspect and stage official or permitted artwork yourself. Use --brand for a branded film. A logo from a different product or an invented badge is a failed check. Never present the illustrative marks in sample replays as official.
 2. List hard-to-pronounce names, acronyms, commands and figures. Verify pronunciations. Build the dry voice first, check its transcript and fix uncertain lines before setting word marks. Preserve exact spelling on screen.
 3. Choose the treatment from [the visual styles guide](references/styles.md). Use the subject to determine framing, scale, action and pace. Plan the proof before selecting transitions.
+
+4. Design [three cover options](references/covers.md) and place the winner inside the film as a natural reveal. Make the claim concrete enough to prove in the opening. When the subject is the tool itself, use [a visible test, actual waveform or moving replay](references/styles.md#make-the-video-demonstrate-its-own-claim).
 
 ## Direct the film
 
@@ -45,6 +47,8 @@ python "$K/scripts/produce.py" new my-film --name "Project name" --accent "#2465
 python "$K/scripts/produce.py" voice my-film
 # For spoken English with Moonshine installed
 python "$K/scripts/listen.py" my-film
+# For a designed thumbnail, create cover.json and stage the hero first.
+python "$K/scripts/produce.py" cover my-film
 python "$K/scripts/produce.py" check my-film
 python "$K/scripts/produce.py" proof my-film
 # Inspect proof.jpg, edit the story or assets, then render.
@@ -55,6 +59,6 @@ The new project starts with an empty shot list. Fill it with the requested story
 
 ## Acceptance
 
-Review opening.jpg, every review-*.jpg and cuts-*.jpg, and the encoded motion at important transitions. Inspect motion.json for flagged frames and mix levels. Use the [review procedure](references/finishing.md#read-the-encoded-review) to check each candidate. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4 and captions.srt. Report artwork sources, reconstructions, pronunciation exceptions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
+Review opening.jpg, every review-*.jpg and cuts-*.jpg, and the encoded motion at important transitions. Inspect motion.json for flagged frames and mix levels. Use the [review procedure](references/finishing.md#read-the-encoded-review) to check each candidate. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4, captions.srt, thumbnail.jpg and thumbnail-time.txt. Check the selected image at phone size. Report artwork sources, reconstructions, pronunciation exceptions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
 
 For older projects with an art field and no stage, use [the legacy format](references/format.md). Use stage for new work.

@@ -25,3 +25,25 @@ For a short film prioritize a single clear demonstration. For a longer storyboar
 ## Review the hard parts
 
 Inspect the first two seconds muted. The subject and problem should already be clear. Inspect the exact frame where information changes, then the last settled frame. Check each logo, connector endpoint, screen crop, spoken number, unit, arrow glyph and comparison total. Look for unintended labels from a previous project. Use [the finishing guide](finishing.md) for a second pass on actual encoded frames.
+
+## Make the video demonstrate its own claim
+
+Choose a visible event, show it first, and use it again as evidence. If timing is the subject, use the same framing in both trials. Move the sound independently while keeping contact at the same moment. Leave a quiet gap before the explanation. For a narration feature, show amplitude from the actual take. For a rendering feature, replay the first shot on a phone inside the end shot. Use the strongest reveal as a [cover](covers.md).
+
+These examples are objects inside the story array. Supply assets/token.png as a tightly cropped transparent illustration, ideally circular. Use the following pair only if a timing demonstration helps the story.
+
+```json
+[
+  {"stage":"impact","file":"token.png","at":0.78,"lead":0.98,"say":"Too early.","caption":"Too *early.*","seconds":2.3,"cues":[[0.17,"snap",0.18,0]]},
+  {"stage":"impact","file":"token.png","at":0.78,"lead":0.98,"say":"Right on time.","caption":"Right *on time.*","seconds":2.4,"cues":[[0.78,"snap",0.18,0]]},
+  {"stage":"waveform","say":"Hear the difference?","caption":"Hear the/*difference?*","heading":"voice.wav","cues":[]},
+  {"stage":"replay","shot":2,"rate":1,"offset":0,"caption":"Watch it *again.*","seconds":2.3,"cues":[[0.78,"snap",0.18,0]]}
+]
+```
+
+- impact uses downward acceleration and smaller rebounds. Set at between 0.25 and 2 seconds. The cue is separate. Check transparent padding and the contact frame. Keep the same landing surface for the comparison.
+- lead adds 0–10 seconds of silence ahead of a spoken beat. Default word timing and SRT follow the delay. Explicit marks and sound cue offsets remain absolute seconds from beat start. Do not add the delay twice.
+- waveform follows the actual isolated voice. Avoid a music-only beat. Listen before adding any foreground effect.
+- replay takes a previous one-based shot number and rerenders that moving picture, without its original audio, inside a phone. Offset is in source seconds, rate is a speed multiplier, and the last frame holds after the source ends. Do not nest replays. Choose a source that is simple enough to read at a smaller scale.
+
+For a looping end, track one returning object into its opening pose. Match center, scale, velocity, light and background at the join. Check the last and first six frames consecutively. Avoid crossfading two offset copies of the subject.

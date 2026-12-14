@@ -120,6 +120,11 @@ def edit(book, base, folder):
         if len(nz):
             a = a[max(0, nz[0] - 720) : nz[-1] + 1200]
             a = a * min(0.125 / max(0.001, np.mean(a * a) ** 0.5), 0.85 / abs(a).max())
+        lead = b.get("lead", 0)
+        if lead:
+            if not (b.get("voice") or b.get("say")) or not 0 <= lead <= 10:
+                raise ValueError("lead must be 0–10 seconds on a spoken beat")
+            a = np.pad(a, (round(lead * SR), 0))
         frames = max(
             round(b.get("seconds", 0) * FPS),
             int(np.ceil(len(a) / STEP)) + (b.get("hold", 8) if len(nz) else 0),
