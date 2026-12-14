@@ -19,6 +19,8 @@ def config(base):
         raise ValueError("Cover needs file, line and punch")
     if not (base/"assets"/obj["file"]).is_file():
         raise ValueError("Missing cover artwork")
+    if not isinstance(obj.get("approach",0),(float,int)) or not 0 <= obj.get("approach",0) <= 10:
+        raise ValueError("Cover approach must be 0–10 seconds")
     return obj
 
 
@@ -83,6 +85,9 @@ def poster(base, t=1, design=None):
     bg,art,y,fg=layers(base,design)
     im=bg.copy()
     p=ease(t/.38)
+    approach=config(base).get("approach",0)
+    if approach:
+        p*=.35+.65*min(1,t/approach)
     place(im,art,540,y+42*(1-p),.94+.06*p)
     place(im,fg,540,960+34*(1-p),1,.54+.46*p)
     return im
@@ -96,7 +101,7 @@ def sheet(images):
 
 
 def variants(base):
-    candidates=[poster(base,1,k) for k in NAMES]
+    candidates=[poster(base,10,k) for k in NAMES]
     sheet(candidates).save(base/"cover-options.jpg",quality=95)
     candidates[NAMES.index(config(base).get("design","focus"))].save(base/"cover.png")
 

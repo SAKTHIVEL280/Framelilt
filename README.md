@@ -8,7 +8,13 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 [Brand kit and logo files](brand/README.md)
 
-## Beta 7
+## Beta 8
+
+[Rebuild the 44.93-second Short](framelilt/examples/studio-cut/README.md) with its voice, custom graphics and timing test. The [laptop stage](framelilt/references/showcase.md) fits your screenshot into a device and positions captions using the visible edges of the letters.
+
+![FrameLilt studio example](framelilt/examples/studio-cut/proof.jpg)
+
+## Layouts
 
 Connect icons, unfold stacked screens and reveal a checklist on the spoken beat. Move captions independently of the artwork. [Try the layout exercise](framelilt/references/blocking.md) with the included assets.
 

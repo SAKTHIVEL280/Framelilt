@@ -667,7 +667,11 @@ def stage_frame(b, base, words, t):
     zoom = 1
     f = base / "assets" / (b.get("asset", "") + ".png")
     r = ease((t + 0.015) / 0.43)
-    if stage in layouts.NAMES:
+    if stage == "laptop":
+        import showcase
+        cy = showcase.paint(im,b,base,words,u)
+        u = .5
+    elif stage in layouts.NAMES:
         im,cy = layouts.paint(im,b,base,t)
     elif stage in scenes.STYLES:
         im, cy = scenes.compose(im, b, base, t, u, BLUE)
@@ -1031,6 +1035,9 @@ def stage_frame(b, base, words, t):
     if cy is not None:
         cy,zoom=camera.words_pose(b,t,b.get("caption_y", cy),zoom)
         lettering(im, words, t, cy, u, zoom, b.get("entrance","rise"))
+    if "track" in b:
+        import showcase
+        im = showcase.track(im,*b["track"],t/length,paper=PAPER)
     im = camera.transition(im,b,t,PAPER)
     if stage != "number":
         text(

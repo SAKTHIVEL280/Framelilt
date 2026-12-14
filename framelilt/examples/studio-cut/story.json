@@ -1,0 +1,950 @@
+[
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "open",
+    "say": "I asked my coding agent to make a video.",
+    "subtitle": "I asked my coding agent to make a video.",
+    "caption": "I asked my *coding agent*/to make a *video*",
+    "sizes": [
+      96,
+      96
+    ],
+    "span": 2,
+    "seconds": 2.6,
+    "cues": [
+      [
+        0.27,
+        "key",
+        0.08,
+        0
+      ],
+      [
+        0.67,
+        "key",
+        0.07,
+        0.1
+      ],
+      [
+        1.38,
+        "snap",
+        0.11,
+        0
+      ],
+      [
+        1.53,
+        "swipe",
+        0.07,
+        0
+      ]
+    ],
+    "proof_at": 2.22,
+    "track": [
+      [
+        0.97,
+        36
+      ],
+      [
+        1,
+        -29
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "problem",
+    "say": "But something sounds off.",
+    "subtitle": "But something sounds off.",
+    "caption": "but something/*sounds off*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.32,
+    "seconds": 1.9,
+    "cues": [
+      [
+        -0.14,
+        "lift",
+        0.07,
+        0
+      ]
+    ],
+    "track": [
+      [
+        0.86,
+        71
+      ],
+      [
+        1.1,
+        -52
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "before",
+    "say": "Hear that?",
+    "subtitle": "Hear that?",
+    "caption": "Hear *that?*",
+    "sizes": [
+      96
+    ],
+    "span": 0.52,
+    "seconds": 2.14,
+    "cues": [],
+    "lead": 0.97,
+    "click_at": 0.17,
+    "proof_at": 1.84,
+    "track": [
+      [
+        0.93,
+        62
+      ],
+      [
+        1.1,
+        -60
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "explain",
+    "say": "The click comes before the ball even lands.",
+    "subtitle": "The click comes before the ball even lands.",
+    "caption": "the *click* comes/before it *lands*",
+    "sizes": [
+      96,
+      96
+    ],
+    "span": 1.87,
+    "seconds": 2.65,
+    "cues": [
+      [
+        0.25,
+        "key",
+        0.08,
+        0
+      ],
+      [
+        1.52,
+        "key",
+        0.08,
+        0.3
+      ]
+    ],
+    "arrive": 155,
+    "track": [
+      [
+        0.89,
+        74
+      ],
+      [
+        1.035,
+        -55
+      ]
+    ]
+  },
+  {
+    "stage": "cover",
+    "scene": "code",
+    "say": "Luckily, this entire Short is code.",
+    "subtitle": "Luckily, this entire Short is code.",
+    "caption": "This Short/is code",
+    "sizes": [
+      85,
+      85
+    ],
+    "span": 1.2,
+    "seconds": 2.45,
+    "cues": [
+      [
+        0.24,
+        "key",
+        0.09,
+        0.15
+      ],
+      [
+        0.48,
+        "key",
+        0.08,
+        -0.2
+      ],
+      [
+        0.82,
+        "snap",
+        0.1,
+        0.1
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "timeline",
+    "say": "So I changed one number.",
+    "subtitle": "So I changed one number.",
+    "caption": "so I changed/*one number*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.33,
+    "seconds": 2.15,
+    "cues": [
+      [
+        0.6,
+        "key",
+        0.08,
+        0
+      ],
+      [
+        1.12,
+        "key",
+        0.11,
+        0
+      ],
+      [
+        1.22,
+        "key",
+        0.09,
+        0
+      ]
+    ],
+    "track": [
+      [
+        1.09,
+        -42
+      ],
+      [
+        1,
+        63
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "after",
+    "say": "There we go.",
+    "subtitle": "There we go.",
+    "caption": "There we *go*",
+    "sizes": [
+      96
+    ],
+    "span": 0.6,
+    "seconds": 2.36,
+    "cues": [],
+    "lead": 0.97,
+    "click_at": 0.78,
+    "proof_at": 1.84,
+    "track": [
+      [
+        0.93,
+        62
+      ],
+      [
+        1.1,
+        -60
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "badge",
+    "say": "The trick is a skill I built called FrameLilt.",
+    "subtitle": "The trick is a skill I built called FrameLilt.",
+    "caption": "a skill I built/called *FrameLilt*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.91,
+    "seconds": 2.99,
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.06,
+        0
+      ],
+      [
+        1.81,
+        "bell",
+        0.085,
+        0
+      ]
+    ],
+    "track": [
+      [
+        0.9,
+        86
+      ],
+      [
+        1.12,
+        -85
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "kit",
+    "say": "It gives your agent a set of instructions and rendering tools.",
+    "subtitle": "It gives your agent a set of instructions and rendering tools.",
+    "caption": "*instructions* and/rendering tools",
+    "sizes": [
+      96,
+      85
+    ],
+    "span": 1.76,
+    "seconds": 3.31,
+    "cues": [
+      [
+        0.22,
+        "pop",
+        0.09,
+        -0.4
+      ],
+      [
+        0.37,
+        "pop",
+        0.09,
+        0.4
+      ],
+      [
+        0.5,
+        "pop",
+        0.08,
+        0
+      ]
+    ],
+    "track": [
+      [
+        1.01,
+        88
+      ],
+      [
+        0.88,
+        -64
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "install",
+    "say": "Drop the folder into your project.",
+    "subtitle": "Drop the folder into your project.",
+    "caption": "drop it into/your *project*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.6,
+    "seconds": 2.26,
+    "cues": [
+      [
+        -0.14,
+        "swipe",
+        0.065,
+        0.2
+      ],
+      [
+        1.25,
+        "land",
+        0.12,
+        0
+      ]
+    ],
+    "arrive": 155,
+    "exit_move": true,
+    "track": [
+      [
+        0.88,
+        54
+      ],
+      [
+        1,
+        -68
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "prompt",
+    "say": "Then give your agent a prompt.",
+    "subtitle": "Then give your agent a prompt.",
+    "caption": "then give it/a *prompt*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.43,
+    "seconds": 2.32,
+    "cues": [
+      [
+        0.4,
+        "key",
+        0.07,
+        0
+      ],
+      [
+        0.83,
+        "key",
+        0.07,
+        0.2
+      ],
+      [
+        1.68,
+        "snap",
+        0.12,
+        0
+      ]
+    ],
+    "enter_move": true,
+    "exit_move": true,
+    "track": [
+      [
+        0.89,
+        55
+      ],
+      [
+        0.99,
+        -53
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "cards",
+    "say": "It plans each shot,",
+    "subtitle": "It plans each shot,",
+    "caption": "it plans/each *shot*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.03,
+    "seconds": 2.2,
+    "cues": [
+      [
+        -0.13,
+        "swipe",
+        0.075,
+        0
+      ],
+      [
+        0.59,
+        "snap",
+        0.09,
+        -0.5
+      ],
+      [
+        0.68,
+        "snap",
+        0.06,
+        0.5
+      ]
+    ],
+    "proof_at": 1.66,
+    "enter_move": true,
+    "track": [
+      [
+        0.83,
+        106
+      ],
+      [
+        1,
+        -43
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "voice",
+    "say": "generates the voice you hear right now,",
+    "subtitle": "generates the voice you hear right now,",
+    "caption": "generates the *voice*/you hear right now",
+    "sizes": [
+      96,
+      85
+    ],
+    "span": 1.87,
+    "seconds": 2.5,
+    "cues": [
+      [
+        0.21,
+        "snap",
+        0.08,
+        0
+      ]
+    ],
+    "track": [
+      [
+        1.035,
+        90
+      ],
+      [
+        0.89,
+        -67
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "render",
+    "say": "and draws thirty frames every second.",
+    "subtitle": "and draws thirty frames every second.",
+    "caption": "and draws *30 frames*/every second",
+    "sizes": [
+      96,
+      85
+    ],
+    "span": 1.65,
+    "seconds": 2.5,
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.065,
+        0.15
+      ]
+    ],
+    "arrive": 155,
+    "track": [
+      [
+        0.92,
+        65
+      ],
+      [
+        1.05,
+        -71
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "export",
+    "say": "The video and captions are saved right on my laptop.",
+    "subtitle": "The video and captions are saved right on my laptop.",
+    "caption": "saved right/on *my laptop*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.6,
+    "seconds": 3.25,
+    "cues": [
+      [
+        -0.15,
+        "swipe",
+        0.07,
+        0
+      ],
+      [
+        0.24,
+        "land",
+        0.12,
+        -0.25
+      ],
+      [
+        0.89,
+        "pop",
+        0.105,
+        0.35
+      ],
+      [
+        1.55,
+        "key",
+        0.1,
+        -0.3
+      ],
+      [
+        2.65,
+        "key",
+        0.1,
+        0.3
+      ]
+    ],
+    "track": [
+      [
+        1.04,
+        66
+      ],
+      [
+        0.96,
+        -89
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "question",
+    "say": "Want to see the finished video?",
+    "subtitle": "Want to see the finished video?",
+    "caption": "want to see the/*finished video?*",
+    "sizes": [
+      85,
+      96
+    ],
+    "span": 1.29,
+    "seconds": 2.05,
+    "cues": [
+      [
+        -0.13,
+        "lift",
+        0.085,
+        0
+      ]
+    ],
+    "pill": 1,
+    "arrive": 155,
+    "track": [
+      [
+        0.76,
+        99
+      ],
+      [
+        1.03,
+        -74
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "replay",
+    "say": "You just watched it.",
+    "subtitle": "You just watched it.",
+    "caption": "you just *watched it*",
+    "sizes": [
+      96
+    ],
+    "span": 1.02,
+    "seconds": 1.84,
+    "cues": [
+      [
+        0.25,
+        "bell",
+        0.1,
+        0
+      ],
+      [
+        -0.14,
+        "swipe",
+        0.07,
+        0.4
+      ]
+    ],
+    "exit_move": true,
+    "track": [
+      [
+        0.89,
+        76
+      ],
+      [
+        1,
+        -44
+      ]
+    ]
+  },
+  {
+    "stage": "sequence",
+    "layers": [
+      {
+        "file": "frame.png",
+        "width": 400,
+        "keys": [
+          [
+            0,
+            540,
+            550,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "scene": "end",
+    "say": "You can grab it for free on GitHub.",
+    "subtitle": "You can grab it for free on GitHub.",
+    "caption": "Get *FrameLilt*/for free on GitHub",
+    "sizes": [
+      96,
+      85
+    ],
+    "span": 1.81,
+    "seconds": 3.05,
+    "cues": [
+      [
+        0.25,
+        "snap",
+        0.085,
+        0
+      ]
+    ],
+    "enter_move": true,
+    "track": [
+      [
+        0.9,
+        71
+      ],
+      [
+        1.065,
+        -78
+      ]
+    ]
+  }
+]

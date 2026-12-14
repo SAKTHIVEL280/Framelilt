@@ -18,7 +18,7 @@ STAGES = set(
 )
 STAGES.update(scenes.STYLES)
 STAGES.update(layouts.NAMES)
-STAGES.add("cover")
+STAGES.update(("cover","laptop"))
 CUES = set("swipe key pop land bell snap drop lift".split())
 
 
@@ -141,6 +141,11 @@ def validate(base, book, cfg, timed=False):
                         "check effect name, gain and pan",
                     )
             camera.validate_motion(b,b["frames"]/30 if timed else None)
+            if stage == "laptop":
+                file(b["file"])
+                require(520 <= b.get("width",910) <= 1050 and 40 <= b.get("gap",100) <= 300, "check laptop width and gap")
+                require(isinstance(b.get("above",False),bool), "above must be boolean")
+                require(not {"camera","caption_y","caption_keys","arrive","depart"}.intersection(b), "laptop manages its own framing")
             if stage in layouts.NAMES:
                 layouts.valid(b,file,require,sans,b["frames"]/30 if timed else None)
             if "camera" in b:
@@ -169,9 +174,10 @@ def validate(base, book, cfg, timed=False):
                     require(b.get("offset",0) < source["frames"]/30, "offset exceeds source duration")
             if stage == "cover":
                 import covers
-                covers.config(base)
+                settings = covers.config(base)
                 if timed:
                     require(b["frames"] >= 30, "hold the cover for at least one second")
+                    require(settings.get("approach",0) <= (b["frames"]-8)/30, "finish the approach before the thumbnail frame")
                     require(not b.get("cut"), "leave the selectable cover frame sharp")
             if stage in scenes.STYLES:
                 scenes.check(b, file, require, sans)
@@ -296,6 +302,9 @@ def validate(base, book, cfg, timed=False):
                     )
             if timed:
                 words = typography(b)
+                if stage == "laptop":
+                    import showcase
+                    showcase.validate(b,words)
                 end = b["frames"] / 30
                 if min(a.height for a, _, _, _, plate in words if not plate) < 120:
                     print(f"Inspect beat {i + 1}: fitted caption below 60 px")

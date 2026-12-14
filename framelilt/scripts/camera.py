@@ -97,5 +97,11 @@ def validate_motion(b, end=None):
     for name in ("arrive","depart"):
         if name in b and not -900<=b[name]<=900:
             raise ValueError("Use a vertical offset within 900 px")
+    if "track" in b:
+        poses = b["track"]
+        if b.get("stage") in ("cover","laptop") or len(poses) != 2 or any(
+            len(p) != 2 or not .6 <= p[0] <= 1.4 or not -240 <= p[1] <= 240 for p in poses
+        ):
+            raise ValueError("Use two track poses [scale, y offset] on a standard shot")
     if b.get("stage")=="cover" and any(k in b for k in ("arrive","depart","caption_keys")):
         raise ValueError("Keep covers still")

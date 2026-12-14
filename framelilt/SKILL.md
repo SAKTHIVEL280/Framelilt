@@ -23,6 +23,8 @@ Deliver a playable MP4, captions, thumbnail, selection time and editable sources
 
 ## Direct the film
 
+Start with [the evidence and spacing guide](references/showcase.md). Inspect the [complete Short](examples/studio-cut/proof.jpg) and [rebuild it offline](examples/studio-cut/README.md) to study the custom scenes. Pair the opening claim with a test. Check that the viewer can see the changed value and hear or see its effect. For software captures use the laptop stage with automatic caption spacing when the device adds context.
+
 Plan the [layout and shot handoff](references/blocking.md) before choosing camera motion. Use a hub to connect an idea to real tools, a stack to turn one prompt into several examples or a checklist to make results easy to scan. Make caption placement respond to the subject. Inspect four neighboring shots together. If the viewer could swap their graphics without changing the argument, redraw the evidence.
 
 Read [camera and comparison techniques](references/camera.md) before blocking a new film. Identify a subject that deserves a close-up and a relationship that needs a wider view. Coordinate camera keys, caption entrances and sound. If relevant footage is available, compare the rendered film with clips of the same treatment using scripts/benchmark.py. Review any differences, correct the specific shots and inspect the new encode.
