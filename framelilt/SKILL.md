@@ -1,16 +1,23 @@
 ---
 name: framelilt
-description: Direct and render original vertical software explainers on an off-white canvas with kinetic typography, custom animated graphics, screen close-ups, verified terminal demos, narration, music and synchronized effects. Use for a storyboard, production-ready project, or finished vertical MP4.
+description: Direct and render original vertical explainers for products, software, comparisons and concepts with kinetic typography, custom animated graphics, screen close-ups, verified terminal demos, narration, music and synchronized effects. Use for a storyboard, production-ready project, or finished vertical MP4.
 ---
 
 # FrameLilt — Produce a kinetic software explainer
 
-Deliver a playable MP4, captions and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and [motion and sound direction](references/direction.md) and inspect the two samples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
+Deliver a playable MP4, captions and editable sources. Everything below resolves relative to this SKILL.md. Read [the production guide](references/studio.md) and [motion and sound direction](references/direction.md) and inspect the relevant examples before designing. A sample is a reference for craft. Change the art direction, subject and demonstrations to suit the brief.
 
 |Study|What to carry into the new film|
 |---|---|
 |[Codex proof](examples/commands/proof.jpg) · [story](examples/commands/story.json)|A typographic hook, product sticker, recurring corner motif, phone, precise crop, command entry, source highlight, fix, recap.|
 |[Git proof](examples/git-switch/proof.jpg) · [story](examples/git-switch/story.json) · [art generator](examples/git-switch/design.py)|An orange branch badge becomes a two-position switch. Its position is driven by verified Git state. Use the same idea of an object doing the explanatory work.|
+|[Resolution proof](examples/pixels/proof.jpg) · [story](examples/pixels/story.json) · [illustration](examples/pixels/design.py)|A product close-up, monochrome editorial question, branching diagram, animated comparison and a geometric payoff.|
+
+## Before designing shots
+
+1. Follow [brand sourcing and voice checks](references/identity.md). Identify the actual products and publishers. Find, inspect and stage official or permitted artwork yourself. Use --brand for a branded film. A logo from a different product or an invented badge is a failed check. Never present the illustrative marks in sample replays as official.
+2. List hard-to-pronounce names, acronyms, commands and figures. Verify pronunciations. Build the dry voice first, check its transcript and fix uncertain lines before setting word marks. Preserve exact spelling on screen.
+3. Choose the treatment from [the visual styles guide](references/styles.md). Use the subject to determine framing, scale, action and pace. Plan the proof before selecting transitions.
 
 ## Direct the film
 
@@ -33,7 +40,11 @@ Use Python 3.12 and a recent FFmpeg with ffprobe. Set K to the absolute installe
 ```sh
 python "$K/scripts/produce.py" doctor
 python "$K/scripts/produce.py" new my-film --name "Project name" --accent "#2465ee"
-# Create assets in my-film/assets and write my-film/story.json.
+# For a branded project add --brand "Exact product name" to new above.
+# Stage the assets, then write my-film/story.json.
+python "$K/scripts/produce.py" voice my-film
+# For spoken English with Moonshine installed
+python "$K/scripts/listen.py" my-film
 python "$K/scripts/produce.py" check my-film
 python "$K/scripts/produce.py" proof my-film
 # Inspect proof.jpg, edit the story or assets, then render.
@@ -44,6 +55,6 @@ The new project starts with an empty shot list. Fill it with the requested story
 
 ## Acceptance
 
-Review opening.jpg, every review-*.jpg and cuts-*.jpg, and the encoded motion at important transitions. Inspect motion.json for flagged frames and mix levels. Use the [review procedure](references/finishing.md#read-the-encoded-review) to check each candidate. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4 and captions.srt. Report reconstructions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
+Review opening.jpg, every review-*.jpg and cuts-*.jpg, and the encoded motion at important transitions. Inspect motion.json for flagged frames and mix levels. Use the [review procedure](references/finishing.md#read-the-encoded-review) to check each candidate. Inspect the paid-off visual, callout accuracy, last readable word, cursor, safe areas, glyphs, full command and timing against the audio. Speak the copy aloud or audition when possible. Fix defects and rerender. Inspect film.mp4 and captions.srt. Report artwork sources, reconstructions, pronunciation exceptions, dependencies and checks you could not perform. A numeric comparison cannot prove visual quality.
 
 For older projects with an art field and no stage, use [the legacy format](references/format.md). Use stage for new work.

@@ -81,7 +81,10 @@ def cue(name):
 
 
 def edit(book, base, folder):
-    tts = None
+    from diction import dictionary, plan, synthesis
+    rules = dictionary(base)
+    report = []
+    tts = phonemizer = None
     pos = 0
     tracks = []
     for i, b in enumerate(book):
@@ -93,12 +96,27 @@ def edit(book, base, folder):
 
                 tts = TextToSpeech().language("en_us").voice("kokoro_af_heart")
                 tts.load()
-            samples, rate = tts.synthesize(b["say"], speed=b.get("speed", 1.05))
+            parts, used, inspect = plan(b, rules)
+            if phonemizer is None and any(isinstance(p, dict) for p in parts):
+                from moonshine_voice.g2p import GraphemeToPhonemizer
+                phonemizer = GraphemeToPhonemizer("en_us")
+            text, ipa = synthesis(parts, phonemizer)
+            speed = b.get("speed", 1.05)
+            if ipa:
+                samples, rate = tts.synthesize_from_phonemes(ipa, speed=speed)
+            else:
+                samples, rate = tts.synthesize(text, speed=speed)
+            report.append(dict(beat=i+1, at=round(pos/FPS, 3), say=b["say"],
+                               text=text, ipa=ipa, applied=used, inspect=inspect))
+            if used or inspect:
+                print(f"Speech {i+1}: rules {used}, review {inspect}")
             assert rate == SR
             a = np.array(samples)
         else:
             a = np.zeros(round(SR * b["seconds"]))
         nz = np.flatnonzero(abs(a) > 0.006)
+        if not len(nz) and (b.get("say") or b.get("voice")):
+            raise ValueError(f"Silent narration at beat {i+1}")
         if len(nz):
             a = a[max(0, nz[0] - 720) : nz[-1] + 1200]
             a = a * min(0.125 / max(0.001, np.mean(a * a) ** 0.5), 0.85 / abs(a).max())
@@ -114,6 +132,10 @@ def edit(book, base, folder):
         tracks.append(np.pad(a, (0, frames * STEP - len(a))))
     if tts:
         tts.close()
+    if phonemizer:
+        phonemizer.close()
+    (folder / "pronunciation-report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     (folder / "timeline.json").write_text(
         json.dumps(book, indent=2, ensure_ascii=False)
     )

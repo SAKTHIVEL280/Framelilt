@@ -4,7 +4,15 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 ![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
 
-## Beta 3
+## Beta 4
+
+[Product, editorial, diagram and comparison layouts](framelilt/references/styles.md) · [Artwork sourcing and pronunciation checks](framelilt/references/identity.md)
+
+![Five shots from the resolution example](framelilt/examples/pixels/proof.jpg)
+
+For a new branded video, use --brand and register the reviewed logo before rendering. For speech, preview the dry recording and check its transcript. The three replay projects include local narration. The first English recognition run downloads an optional model. For SVG artwork install rsvg-convert or use a PNG.
+
+## Motion review
 
 Use continuous motion through waypoints or a softer stop for a close-up. The renderer also produces frame comparisons at each cut and a motion report for finding possible flashes, jumps and long holds.
 

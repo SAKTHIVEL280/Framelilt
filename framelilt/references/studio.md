@@ -35,6 +35,7 @@ Each cues entry is [local seconds, effect, linear gain, pan]. Negative seconds l
 |diff, repair|Set before and after to one short line each. Supply file_title, chip and source, a five-line array with the changed line at index 2.|
 |promise, timeline|Use three short items for the screenshot, history and review icons. timeline pulls the diagram into a phone. For unrelated subjects replace the artwork through sequence.|
 |recap|Provide three short commands in items. Allow at least 3.5 seconds.|
+|product, branch, ledger, editorial|Use [the visual styles guide](styles.md) for a close-up, animated diagram, comparison or monochrome cutout.|
 |sequence|Animate custom cutouts, screenshots, labels, drawn paths and rings. See below.|
 
 ## Build new shots
@@ -64,6 +65,6 @@ review.py checks stream timing, writes captions and exports three poses per shot
 
 ## Portable project controls
 
-Use produce.py new to create a project. The accent is a six-digit hex color. Set monogram to one or two letters for a generated badge or supply mark for original art. Set credit to an empty string to omit it. The special theme codex is for the Codex sample. Other projects use neutral defaults. Supply three filenames in icons to use your own graphics in promise or timeline, otherwise new projects use numbered nodes.
+Use produce.py new to create a project. The accent is a six-digit hex color. New projects default to plain title_text. For real brands use [reviewed assets](identity.md). For a fictional badge remove title_text and set monogram to one or two letters. Set credit to an empty string to omit it. The special theme codex is for the Codex sample. Other projects use neutral defaults. Supply three filenames in icons to use your own graphics in promise or timeline, otherwise new projects use numbered nodes.
 
 For detail, ruler and reveal outside the sample, supply crop as [left, top, right, bottom] in source pixels. Keep its width about 1.89 times the height. For ruler supply chip with the correct measurement. To highlight an action in phone, attach or a cropped detail set ellipse to [center x, center y, radius x, radius y] on the final 1080×1920 canvas. Specify caption_y to change the caption center and proof_at to select a proof time. For a sequence layer, until removes it at that local second. Use [these recipes](recipes.md) for the spotlight and playback stages.

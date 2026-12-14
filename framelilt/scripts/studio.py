@@ -12,6 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 from render import MONO, ROOT, blank, ease, font, label, place, pop, roundbox, shade
 from sound import FPS
+import scenes
 
 PAPER = "#f3f3f3"
 INK = "#161616"
@@ -58,10 +59,16 @@ def badge(n=400, muted=False, sticker=False):
         src.thumbnail((n, n), Image.Resampling.LANCZOS)
         a = blank(n, n)
         a.alpha_composite(src, ((n - src.width) // 2, (n - src.height) // 2))
-        if muted:
+        if muted and not PROJECT.get("brand"):
             alpha = a.getchannel("A")
             a = a.convert("L").convert("RGBA")
             a.putalpha(alpha)
+        return a
+    if PROJECT.get("brand") or PROJECT.get("title_text"):
+        title = PROJECT.get("brand") or PROJECT["title_text"]
+        a = blank(n, n)
+        size = max(1, int(min(n * 0.22, 0.90 * n * 100 / max(1, sans(100, 650).getlength(title)))))
+        text(a, (n/2, n/2), title, size, 650, INK)
         return a
     if PROJECT.get("monogram"):
         a = blank(n, n)
@@ -411,10 +418,14 @@ def typing(im, cmd, x, y, dt, scale=1):
 
 @lru_cache(24)
 def logo(n):
+    if PROJECT.get("brand"):
+        return badge(n)
     return shade(badge(n, False, True))
 
 
 def corners(im, t, mono=False):
+    if PROJECT.get("brand") or PROJECT.get("title_text"):
+        return
     r = ease((t + 0.18) / 0.68)
     for sign in [-1, 1]:
         spin(
@@ -638,7 +649,9 @@ def stage_frame(b, base, words, t):
     zoom = 1
     f = base / "assets" / (b.get("asset", "") + ".png")
     r = ease((t + 0.015) / 0.43)
-    if stage in ("spotlight", "playback"):
+    if stage in scenes.STYLES:
+        im, cy = scenes.compose(im, b, base, t, u, BLUE)
+    elif stage in ("spotlight", "playback"):
         cy = b.get("caption_y", 1320)
         if b.get("grid", 1):
             im = grid(b.get("grid", 1)).copy()
@@ -683,7 +696,10 @@ def stage_frame(b, base, words, t):
         if stage == "hook":
             cy = 831
             z = pop((t - 0.25) / 0.52)
-            if z > 0:
+            if PROJECT.get("brand") or PROJECT.get("title_text"):
+                cy = 1075
+                place(im, logo(420), 540, 518, 0.90 + 0.10 * ease(t / 0.44))
+            elif z > 0:
                 spin(
                     im,
                     logo(391),
@@ -701,10 +717,11 @@ def stage_frame(b, base, words, t):
         n = b["num"]
         text(im, (540, 275 + 100 * (1 - r)), f"#{n}", 173, 775, BLUE, italic=True)
         a = ease((t - 0.17) / 0.59)
-        d.line((540, 875, 540, 875 + 582 * a), BLUE, 6)
-        spin(
-            im, badge(945), 540, 2210 - 424 * a, 64 * (1 - a) - 10 * u, 0.78 + 0.37 * a
-        )
+        if PROJECT.get("brand") or PROJECT.get("title_text"):
+            place(im, badge(420), 540, 1240, 0.90 + 0.10 * a, a)
+        else:
+            d.line((540, 875, 540, 875 + 582 * a), BLUE, 6)
+            spin(im, badge(945), 540, 2210 - 424 * a, 64 * (1 - a) - 10 * u, 0.78 + 0.37 * a)
         zoom = 0.73 + 0.27 * pop((t + 0.04) / 0.5)
     elif stage in ["promise", "timeline"]:
         cy = 1150
@@ -840,7 +857,7 @@ def stage_frame(b, base, words, t):
             if not close:
                 pointer(im, 917 - 759 * q, 1030 - 536 * q)
             if close:
-                spin(im, logo(443), 540, 671, 28 * (1 - close), close)
+                spin(im, logo(443), 540, 671, 0 if PROJECT.get("brand") else 28 * (1 - close), close)
         if stage == "last":
             dashed(
                 im, [(688, 774), (831, 863), (957, 975), (710, 988)], (t - 0.78) / 0.72

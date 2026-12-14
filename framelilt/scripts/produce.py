@@ -9,11 +9,14 @@ import subprocess as sp
 import sys
 from pathlib import Path
 
+import scenes
+
 HERE = Path(__file__).resolve().parent
 EXAMPLE = HERE.parent / "examples" / "commands"
 STAGES = set(
     "hook title bridge question outro number promise timeline phone inspect save attach type last interrupt prompt terminal diff repair detail ruler reveal compare recap sequence spotlight playback".split()
 )
+STAGES.update(scenes.STYLES)
 CUES = set("swipe key pop land bell snap drop lift".split())
 
 
@@ -75,6 +78,10 @@ def require(ok, msg):
 def validate(base, book, cfg, timed=False):
     from PIL import Image
     from studio import sans, typography
+    from diction import dictionary, plan
+    from assets import validate_brand
+    validate_brand(base, cfg)
+    rules = dictionary(base)
 
     def file(name):
         p = base / "assets" / name
@@ -94,6 +101,10 @@ def validate(base, book, cfg, timed=False):
     errors = []
     for i, b in enumerate(book):
         try:
+            if b.get("say") and not b.get("voice"):
+                _, _, risks = plan(b, rules)
+                if risks and not timed:
+                    print(f"Check the reading of beat {i+1}: {risks}")
             stage = b["stage"]
             require(stage in STAGES, "unknown stage " + stage)
             require(
@@ -127,6 +138,8 @@ def validate(base, book, cfg, timed=False):
                         name in CUES and -1 <= pan <= 1 and 0 <= gain <= 1,
                         "check effect name, gain and pan",
                     )
+            if stage in scenes.STYLES:
+                scenes.check(b, file, require, sans)
             if stage == "number":
                 require("num" in b, "missing num")
             if stage in ("promise", "timeline", "recap"):
@@ -286,13 +299,14 @@ def validate(base, book, cfg, timed=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "action", choices=["doctor", "new", "demo", "check", "proof", "render"]
+        "action", choices=["doctor", "new", "demo", "check", "voice", "proof", "render"]
     )
     parser.add_argument("project", type=Path, nargs="?")
     parser.add_argument("--name", default="Studio")
+    parser.add_argument("--brand", help="Exact brand or product name requiring verified artwork")
     parser.add_argument("--accent", default="#2465ee")
     parser.add_argument(
-        "--example", choices=["commands", "git-switch"], default="commands"
+        "--example", choices=["commands", "git-switch", "pixels"], default="commands"
     )
     args = parser.parse_args()
     doctor()
@@ -321,7 +335,7 @@ def main():
                     dict(
                         credit=args.name,
                         accent=args.accent,
-                        monogram=args.name[:1].upper(),
+                        **({"brand": args.brand} if args.brand else {"title_text": args.name}),
                         tab=args.name,
                         folder="~/project",
                         status="main",
@@ -336,6 +350,17 @@ def main():
     src = base / "story.json"
     cfg = read(base / "studio.json") if (base / "studio.json").exists() else {}
     book = read(src)
+    if args.action == "voice":
+        from sound import edit
+        require(isinstance(book, list) and book, "Add at least one narration beat")
+        for i, beat in enumerate(book):
+            require(beat.get("voice") or beat.get("say") or beat.get("seconds", 0) > 0,
+                    f"Beat {i+1} needs voice, say or seconds")
+        folder = base / "build"
+        folder.mkdir(exist_ok=True)
+        edit(book, base, folder)
+        print(folder / "voice.wav", folder / "pronunciation-report.json")
+        return
     validate(base, book, cfg)
     if args.action == "check":
         return

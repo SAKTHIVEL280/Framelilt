@@ -1,0 +1,281 @@
+[
+  {
+    "stage": "product",
+    "file": "lake.png",
+    "tag": "1600 × 1000",
+    "caption": "Shrink this photo/*by half.*",
+    "sizes": [
+      96,
+      138
+    ],
+    "say": "Shrink this photo by half.",
+    "marks": [
+      0.11,
+      0.4,
+      0.58,
+      1,
+      1.17
+    ],
+    "seconds": 2.1,
+    "cues": [
+      [
+        0.58,
+        "snap",
+        0.09,
+        0
+      ]
+    ],
+    "subtitle": "Shrink this photo by half.",
+    "start": 0,
+    "frames": 63,
+    "speech": 1.4616
+  },
+  {
+    "stage": "editorial",
+    "file": "lake.png",
+    "tag": "PIXEL COUNT",
+    "caption": "*HALF THE*/PIXELS?",
+    "sizes": [
+      105,
+      118
+    ],
+    "say": "Do you lose half the pixels?",
+    "seconds": 2.2,
+    "span": 1.15,
+    "cues": [
+      [
+        -0.12,
+        "swipe",
+        0.08,
+        0
+      ]
+    ],
+    "subtitle": "Do you lose half the pixels?",
+    "start": 63,
+    "frames": 66,
+    "speech": 1.4679
+  },
+  {
+    "stage": "branch",
+    "file": "lake.png",
+    "nodes": [
+      {
+        "file": "width.png",
+        "label": "1600 to 800"
+      },
+      {
+        "file": "height.png",
+        "label": "1000 to 500"
+      }
+    ],
+    "caption": "Both sides/get *shorter.*",
+    "sizes": [
+      110,
+      127
+    ],
+    "say": "Watch what happens to both sides.",
+    "seconds": 2.65,
+    "span": 1.55,
+    "cues": [
+      [
+        0.65,
+        "pop",
+        0.07,
+        -0.4
+      ],
+      [
+        0.78,
+        "pop",
+        0.07,
+        0.4
+      ]
+    ],
+    "subtitle": "Watch what happens to both sides.",
+    "start": 129,
+    "frames": 80,
+    "speech": 1.6133
+  },
+  {
+    "stage": "ledger",
+    "heading": "WIDTH × HEIGHT     PIXELS",
+    "rows": [
+      [
+        "1600 × 1000",
+        "1.6 M"
+      ],
+      [
+        "800 × 1000",
+        "0.8 M"
+      ],
+      [
+        "800 × 500",
+        "0.4 M"
+      ]
+    ],
+    "caption": "Half the width./*Half the height.*",
+    "sizes": [
+      97,
+      100
+    ],
+    "say": "Half the width, times half the height.",
+    "marks": [
+      0.08,
+      0.25,
+      0.41,
+      1.01,
+      1.23,
+      1.39
+    ],
+    "at": 1.52,
+    "seconds": 3.25,
+    "cues": [
+      [
+        0.18,
+        "key",
+        0.08,
+        -0.2
+      ],
+      [
+        0.34,
+        "key",
+        0.08,
+        0
+      ],
+      [
+        1.59,
+        "land",
+        0.12,
+        0.3
+      ]
+    ],
+    "subtitle": "Half the width, times half the height.",
+    "proof_at": 2.8,
+    "start": 209,
+    "frames": 98,
+    "speech": 1.6805
+  },
+  {
+    "stage": "sequence",
+    "caption": "One *quarter*/of the pixels.",
+    "sizes": [
+      115,
+      100
+    ],
+    "say": "You're left with just one quarter of the pixels.",
+    "marks": [
+      1.27,
+      1.54,
+      1.91,
+      2.05,
+      2.24
+    ],
+    "seconds": 3.8,
+    "grid": 1,
+    "layers": [
+      {
+        "file": "lake.png",
+        "width": 860,
+        "keys": [
+          [
+            0,
+            540,
+            686,
+            1,
+            0,
+            1
+          ],
+          [
+            0.72,
+            540,
+            686,
+            1,
+            0,
+            1
+          ],
+          [
+            1.56,
+            540,
+            686,
+            1,
+            0,
+            0.14
+          ]
+        ]
+      },
+      {
+        "file": "lake.png",
+        "width": 860,
+        "shadow": false,
+        "curve": "soft",
+        "keys": [
+          [
+            0,
+            540,
+            686,
+            1,
+            0,
+            1
+          ],
+          [
+            0.72,
+            540,
+            686,
+            1,
+            0,
+            1
+          ],
+          [
+            1.56,
+            325,
+            548,
+            0.5,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "text": "25%",
+        "size": 79,
+        "dark": true,
+        "curve": "soft",
+        "keys": [
+          [
+            1.55,
+            752,
+            841,
+            0.8,
+            0,
+            0
+          ],
+          [
+            1.87,
+            752,
+            814,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      [
+        0.66,
+        "lift",
+        0.07,
+        0
+      ],
+      [
+        1.58,
+        "bell",
+        0.09,
+        -0.25
+      ]
+    ],
+    "subtitle": "You're left with just one quarter of the pixels.",
+    "start": 307,
+    "frames": 114,
+    "speech": 2.4709
+  }
+]
