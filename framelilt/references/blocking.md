@@ -36,3 +36,13 @@ This quiet exercise uses only music and effects. The dialogue loudness check may
 A local study of 16 product and software clips gave median large-change spacing of 2.78 seconds. Median routine frame change was 0.79 and the median 90th percentile was 5.16 using the 90 × 160 RGB measurement in analyze.py. That difference is a reason to alternate restrained follow-through with brief decisive movement. It is not a speed target for each shot. Three editorial examples had different rhythms and were kept separate.
 
 Of 2,137 detected stereo peaks, 367 fell within 160 ms of a major picture change. The middle half of those offsets ranged from 37 ms before to 61 ms after the event. As a starting point, land a click within one frame of contact and let a sweep build before the cut. Stereo peaks include speech and music. Do not assign an effect to every detected peak. Always keep the demonstration audible. In a timing comparison, use identical motion and move one cue. Inspect visual and audio timing in the encoded film.
+
+## Follow one object
+
+Use the [object example](../examples/object-cut/README.md) for a full custom production. To use its path treatment in the standard renderer, stage a square transparent cutout with the visible object touching the bottom edge. A horizontal arc is useful for explaining a bounce, a skipped step or a signal crossing checkpoints. Choose a different action if the subject calls for it.
+
+```json
+{"stage":"arc","file":"ball.png","size":150,"contacts":[0.3,0.9,1.5],"seconds":1.9,"caption":"every *bounce*/you see","span":1.1,"cues":[[0.3,"land",0.14,-0.4],[0.9,"pop",0.11,0],[1.5,"land",0.14,0.4]]}
+```
+
+Use two to four contact times in seconds separated by 0.32 to 1.5 seconds. Leave over 0.1 seconds after the last contact. Keep the click times aligned unless demonstrating a deliberate mismatch. The first position is x=210, the last is x=870. Set size from 96 to 205 pixels. Use above=true to move captions above the arc. Check the accent against your cutout. The path, shadow and contact rings use the same clock.

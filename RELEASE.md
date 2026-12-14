@@ -1,5 +1,5 @@
-Beta 8 includes an editable 18-shot Short with local narration, a before-and-after audio demonstration, an animated desktop, a phone replay and selectable thumbnail artwork. Run the example with its own build.py.
+Beta 8.1 makes the illustrated 20-shot Short the default creative example. The opening carries a single object through the first cut. A timing ruler tracks the before and after clicks, and the final frame matches the opening.
 
-The standard laptop stage fits a capture into a device, measures the visible caption and checks the spacing and safe area. The new guide explains how to plan and verify a visual demonstration.
+The new arc stage draws a path, contact shadows and landing rings for your own artwork. The Beta 8 desktop example, laptop stage, caption spacing and camera controls remain included.
 
 Choose framelilt.zip for the portable skill or framelilt-plugin.zip for the plugin. SHA256SUMS covers both archives.

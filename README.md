@@ -4,7 +4,11 @@
 
 An agent skill for making narrated vertical software explainers. FrameLilt combines animated typography, original illustration, close-ups of real output, music and timed effects. The local renderer produces an MP4, captions and editable source files.
 
-![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
+![The object-led Short](framelilt/examples/object-cut/proof.jpg)
+
+## Beta 8.1
+
+[Rebuild the 51.8-second Short](framelilt/examples/object-cut/README.md). This update keeps the Beta 8 tools and makes the illustrated style of Beta 7 the starting point. Follow the purple dot across a cut, hear the difference between two click times and watch the closing frame return to the opening. The [arc stage](framelilt/references/blocking.md#follow-one-object) accepts your own cutout and contact times.
 
 [Brand kit and logo files](brand/README.md)
 

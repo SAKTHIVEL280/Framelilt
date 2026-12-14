@@ -9,6 +9,7 @@ Deliver a playable MP4, captions, thumbnail, selection time and editable sources
 
 |Study|What to carry into the new film|
 |---|---|
+|[Object proof](examples/object-cut/proof.jpg) · [rebuild guide](examples/object-cut/README.md) · [art](examples/object-cut/art.py)|Default visual direction. Carry one recognizable object through a demonstration, a comparison and a seamless loop.|
 |[Codex proof](examples/commands/proof.jpg) · [story](examples/commands/story.json)|A typographic hook, product sticker, recurring corner motif, phone, precise crop, command entry, source highlight, fix, recap.|
 |[Git proof](examples/git-switch/proof.jpg) · [story](examples/git-switch/story.json) · [art generator](examples/git-switch/design.py)|An orange branch badge becomes a two-position switch. Its position is driven by verified Git state. Use the same idea of an object doing the explanatory work.|
 |[Resolution proof](examples/pixels/proof.jpg) · [story](examples/pixels/story.json) · [illustration](examples/pixels/design.py)|A product close-up, monochrome editorial question, branching diagram, animated comparison and a geometric payoff.|
@@ -23,7 +24,7 @@ Deliver a playable MP4, captions, thumbnail, selection time and editable sources
 
 ## Direct the film
 
-Start with [the evidence and spacing guide](references/showcase.md). Inspect the [complete Short](examples/studio-cut/proof.jpg) and [rebuild it offline](examples/studio-cut/README.md) to study the custom scenes. Pair the opening claim with a test. Check that the viewer can see the changed value and hear or see its effect. For software captures use the laptop stage with automatic caption spacing when the device adds context.
+Start with the [object example](examples/object-cut/README.md) unless the brief specifies another style. Give one subject a visible action, match its position across a cut, and bring it back for the payoff. Use clean negative space, mixed-weight type, contact shadows and synchronized accents. Use [arc](references/blocking.md#follow-one-object) for a moving cutout when the action fits. Check the [spacing guide](references/showcase.md). For a workflow that needs a full interface, use the [desktop example](examples/studio-cut/README.md) or a laptop shot.
 
 Plan the [layout and shot handoff](references/blocking.md) before choosing camera motion. Use a hub to connect an idea to real tools, a stack to turn one prompt into several examples or a checklist to make results easy to scan. Make caption placement respond to the subject. Inspect four neighboring shots together. If the viewer could swap their graphics without changing the argument, redraw the evidence.
 

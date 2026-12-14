@@ -4,12 +4,20 @@ from math import hypot
 from PIL import ImageDraw
 from render import blank, ease, place, shade, roundbox
 
-NAMES = ("stack", "checklist", "hub")
+NAMES = ("stack", "checklist", "hub", "arc")
 
 
 def valid(b, file, require, sans, end=None):
     stage=b["stage"]
-    if stage=="stack":
+    if stage=="arc":
+        file(b["file"])
+        times=b["contacts"]
+        require(isinstance(times,list) and 2<=len(times)<=4 and times[0]>=0 and
+                all(.32<=v-u<=1.5 for u,v in zip(times,times[1:])),
+                "use 2–4 contact times spaced 0.32–1.5 seconds apart")
+        require(96<=b.get("size",150)<=205,"arc size must be 96–205 pixels")
+        finish=times[-1]+.1
+    elif stage=="stack":
         files=b["files"]
         require(isinstance(files,list) and 2<=len(files)<=5,"use 2–5 files")
         for f in files:
@@ -88,11 +96,53 @@ def hub(im, core, nodes, t, y=656):
     place(im,core,540,y,.83+.17*ease(t/.39))
 
 
+def arc_pose(times,t):
+    """Use constant gravity between contacts, with shorter hops rising less."""
+    step=660/(len(times)-1)
+    if t<times[0]:
+        return 210, 310*(1-(t/times[0])**2)
+    for i,(a,b) in enumerate(zip(times,times[1:])):
+        if t<=b:
+            p=(t-a)/(b-a)
+            return 210+step*(i+p), min(350,900*(b-a)**2)*4*p*(1-p)
+    return 870,0
+
+
+def arc(im,obj,times,t,floor,accent):
+    from PIL import ImageFilter
+    d=ImageDraw.Draw(im)
+    d.line((106,floor,974,floor),"#adaab8",3)
+    x,h=arc_pose(times,t)
+    for j in range(61):
+        at=times[0]+(times[-1]-times[0])*j/60
+        a,rise=arc_pose(times,at)
+        y=floor-rise-obj.height/2
+        d.ellipse((a-3,y-3,a+3,y+3),fill=accent if at<=t else "#ccc8d8")
+    shadow=blank(340,86)
+    ImageDraw.Draw(shadow).ellipse((65,34,275,52),fill=(30,18,54,175))
+    place(im,shadow.filter(ImageFilter.GaussianBlur(10)),x,floor,
+          obj.width/185+h/1400,1/(1+h/90))
+    for i,at in enumerate(times):
+        p=(t-at)/.29
+        if 0<=p<1:
+            cx=210+660*i/(len(times)-1)
+            r=48+83*ease(p)
+            d.ellipse((cx-r,floor-r*.16,cx+r,floor+r*.16),
+                      outline=accent,width=max(1,round(8*(1-p))))
+    place(im,obj,x,floor-h-obj.height/2)
+
+
 def paint(im,b,base,t):
     from scenes import artwork
     assets=base/"assets"
     top=b.get("above",False)
     y=1065 if top else 665
+    if b["stage"]=="arc":
+        from studio import BLUE
+        size=b.get("size",150)
+        obj=artwork(assets/b["file"],size,size,False,False)
+        arc(im,obj,b["contacts"],t,1220 if top else 890,BLUE)
+        return im,506 if top else 1150
     if b["stage"]=="hub":
         core=artwork(assets/b["file"],305,258,False,b.get("shadow",False))
         nodes=[artwork(assets/f,180,173,False,False) for f in b["icons"]]
