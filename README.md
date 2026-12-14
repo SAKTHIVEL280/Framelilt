@@ -1,8 +1,12 @@
+![FrameLilt — Motion graphics, written in code.](brand/banner.png)
+
 # FrameLilt
 
 An agent skill for making narrated vertical software explainers. FrameLilt combines animated typography, original illustration, close-ups of real output, music and timed effects. The local renderer produces an MP4, captions and editable source files.
 
 ![Storyboard from the Git switch example](framelilt/examples/git-switch/proof.jpg)
+
+[Brand kit and logo files](brand/README.md)
 
 ## Beta 5
 

@@ -2,6 +2,8 @@
 
 Do this before designing a new film. Use the agent's search and browsing tools yourself. Keep the work local except for public source lookups. Do not upload the user's script, screen captures or private product names to asset sites.
 
+For a film specifically about FrameLilt, use the bundled assets/framelilt.png as the local primary source. It matches the plugin icon. Keep this mark out of unrelated films unless the creator requests a tool credit.
+
 ## Find the real artwork
 
 1. List products, organizations and versions in the brief. For each, establish the exact spelling, publisher, product page, icon variant, pronunciation and any UI needed for the demonstration. Verify the product icon separately from its parent company. For a private project inspect the supplied repository for its icon, manifest and design files.
