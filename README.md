@@ -8,7 +8,11 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 [Brand kit and logo files](brand/README.md)
 
-## Beta 6
+## Beta 7
+
+Connect icons, unfold stacked screens and reveal a checklist on the spoken beat. Move captions independently of the artwork. [Try the layout exercise](framelilt/references/blocking.md) with the included assets.
+
+## Camera controls
 
 Compose camera moves around a specific control, leave captions anchored and hand off between shots with a short directional transition. [The camera guide](framelilt/references/camera.md) includes a two-shot example and a local comparison tool for measuring pacing, contrast, audio and long holds.
 

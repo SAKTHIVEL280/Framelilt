@@ -16,7 +16,7 @@ if __name__ in ("__main__", "__mp_main__"):
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 from render import MONO, ROOT, blank, ease, font, label, place, pop, roundbox, shade
 from sound import FPS
-import scenes
+import scenes, layouts
 import camera
 
 PAPER = "#f3f3f3"
@@ -667,7 +667,9 @@ def stage_frame(b, base, words, t):
     zoom = 1
     f = base / "assets" / (b.get("asset", "") + ".png")
     r = ease((t + 0.015) / 0.43)
-    if stage in scenes.STYLES:
+    if stage in layouts.NAMES:
+        im,cy = layouts.paint(im,b,base,t)
+    elif stage in scenes.STYLES:
         im, cy = scenes.compose(im, b, base, t, u, BLUE)
     elif stage in ("spotlight", "playback"):
         cy = b.get("caption_y", 1320)
@@ -1025,9 +1027,10 @@ def stage_frame(b, base, words, t):
             place(im, shade(a), 540, 801 + 235 * j + (1 - z) * 131, 0.81 + 0.19 * z, z)
     else:
         raise ValueError(stage)
-    im = camera.move(im, b, t)
+    im = camera.carry(camera.move(im, b, t), b,t,PAPER)
     if cy is not None:
-        lettering(im, words, t, b.get("caption_y", cy), u, zoom, b.get("entrance","rise"))
+        cy,zoom=camera.words_pose(b,t,b.get("caption_y", cy),zoom)
+        lettering(im, words, t, cy, u, zoom, b.get("entrance","rise"))
     im = camera.transition(im,b,t,PAPER)
     if stage != "number":
         text(

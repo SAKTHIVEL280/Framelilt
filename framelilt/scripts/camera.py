@@ -56,3 +56,46 @@ def transition(im,b,t,paper):
     if radius>.04:
         shifted=shifted.filter(ImageFilter.GaussianBlur(radius*7))
     return shifted
+
+
+def carry(im, beat, t, paper):
+    """Let only the artwork travel. The incoming action can continue under a new caption."""
+    start = beat.get("arrive", 0)
+    end = beat.get("depart", 0)
+    remaining = (beat["frames"]-1)/30 - t
+    dy = start * max(0, 1-t/.44)**3 + end * max(0, 1-remaining/.31)**3
+    if abs(dy) < .5:
+        return im
+    out = Image.new("RGB", im.size, paper)
+    out.paste(im, (0,round(dy)))
+    return out
+
+
+def words_pose(b,t,cy,zoom):
+    if not b.get("caption_keys"):
+        return cy,zoom
+    from studio import pose
+    keys=b["caption_keys"]
+    return pose(keys,max(t,keys[0][0]),"flow")
+
+
+def validate_motion(b, end=None):
+    keys=b.get("caption_keys")
+    if keys is not None:
+        if not isinstance(keys,list) or len(keys)<2:
+            raise ValueError("Add two or more caption_keys")
+        prev=-1
+        for key in keys:
+            if not isinstance(key,list) or len(key)!=3:
+                raise ValueError("Use [seconds, center_y, scale] for caption_keys")
+            t,y,z=key
+            if not (0<=t and prev<t and 140<=y<=1570 and .6<=z<=1.4):
+                raise ValueError("Check caption key times, center and scale")
+            prev=t
+        if end and prev>end:
+            raise ValueError("Caption keys continue past the shot")
+    for name in ("arrive","depart"):
+        if name in b and not -900<=b[name]<=900:
+            raise ValueError("Use a vertical offset within 900 px")
+    if b.get("stage")=="cover" and any(k in b for k in ("arrive","depart","caption_keys")):
+        raise ValueError("Keep covers still")

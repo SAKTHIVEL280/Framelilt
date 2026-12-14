@@ -1,0 +1,19 @@
+[
+  {
+    "stage":"hub", "file":"lake.png","icons":["width.png","height.png"],
+    "caption":"Two *dimensions.*","span":0.75,"seconds":2.1,
+    "camera":[[0,1.18,540,650],[0.75,1,540,650],[2,1.045,540,640]],
+    "arrive":-315,"depart":-260,"cues":[[0.18,"pop",0.08,-0.4],[0.31,"pop",0.08,0.4]]
+  },
+  {
+    "stage":"stack","files":["width.png","lake.png","height.png"],"above":true,
+    "caption":"Width times/*height.*","seconds":2.2,"at":0.42,
+    "caption_keys":[[0,525,0.84],[0.46,475,1],[2.16,430,1.03]],
+    "arrive":345,"entrance":"soft","span":1.1,"cues":[[0.31,"swipe",0.08,0.2]]
+  },
+  {
+    "stage":"checklist","file":"lake.png","caption":"*25%* remains.","span":0.75,
+    "items":["Halve the width","Halve the height","Multiply the two"],"times":[0.31,0.87,1.43],
+    "seconds":3,"cues":[[0.28,"key",0.075,-0.2],[0.84,"key",0.075,0],[1.40,"key",0.075,0.2]]
+  }
+]

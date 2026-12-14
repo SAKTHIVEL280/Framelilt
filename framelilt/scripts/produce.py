@@ -9,7 +9,7 @@ import subprocess as sp
 import sys
 from pathlib import Path
 
-import scenes
+import scenes, layouts, camera
 
 HERE = Path(__file__).resolve().parent
 EXAMPLE = HERE.parent / "examples" / "commands"
@@ -17,6 +17,7 @@ STAGES = set(
     "hook title bridge question outro number promise timeline phone inspect save attach type last interrupt prompt terminal diff repair detail ruler reveal compare recap sequence spotlight playback".split()
 )
 STAGES.update(scenes.STYLES)
+STAGES.update(layouts.NAMES)
 STAGES.add("cover")
 CUES = set("swipe key pop land bell snap drop lift".split())
 
@@ -139,8 +140,10 @@ def validate(base, book, cfg, timed=False):
                         name in CUES and -1 <= pan <= 1 and 0 <= gain <= 1,
                         "check effect name, gain and pan",
                     )
+            camera.validate_motion(b,b["frames"]/30 if timed else None)
+            if stage in layouts.NAMES:
+                layouts.valid(b,file,require,sans,b["frames"]/30 if timed else None)
             if "camera" in b:
-                import camera
                 require(stage != "cover", "keep the thumbnail still")
                 camera.validate(b["camera"], b["frames"]/30 if timed else None)
             require(b.get("entrance", "rise") in ("rise", "slide", "soft", "stamp"),

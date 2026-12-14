@@ -23,6 +23,8 @@ Deliver a playable MP4, captions, thumbnail, selection time and editable sources
 
 ## Direct the film
 
+Plan the [layout and shot handoff](references/blocking.md) before choosing camera motion. Use a hub to connect an idea to real tools, a stack to turn one prompt into several examples or a checklist to make results easy to scan. Make caption placement respond to the subject. Inspect four neighboring shots together. If the viewer could swap their graphics without changing the argument, redraw the evidence.
+
 Read [camera and comparison techniques](references/camera.md) before blocking a new film. Identify a subject that deserves a close-up and a relationship that needs a wider view. Coordinate camera keys, caption entrances and sound. If relevant footage is available, compare the rendered film with clips of the same treatment using scripts/benchmark.py. Review any differences, correct the specific shots and inspect the new encode.
 
 Use [the finishing guide](references/finishing.md) for the shot plan, type hierarchy, sound timing and final review. For a new film, storyboard the problem, action and proof before committing to the full script. Test the most demanding transition at phone size early. Reserve time to correct it before rendering the full film.

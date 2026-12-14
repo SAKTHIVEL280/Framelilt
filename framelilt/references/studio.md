@@ -42,6 +42,7 @@ Use [camera keys and type entrances](camera.md) for a deliberate push, pullback 
 |product, branch, ledger, editorial|Use [the visual styles guide](styles.md) for a close-up, animated diagram, comparison or monochrome cutout.|
 |cover|Build a [selectable thumbnail](covers.md) from cover.json. Hold it for at least a second.|
 |impact, waveform, replay|Use [timed contact, the actual recording or a miniature earlier scene](styles.md#make-the-video-demonstrate-its-own-claim).|
+|hub, stack, checklist|See [blocking and shot handoffs](blocking.md) for connected icons, unfolding surfaces, timed results and upper captions.|
 |sequence|Animate custom cutouts, screenshots, labels, drawn paths and rings. See below.|
 
 ## Build new shots
