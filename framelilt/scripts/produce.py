@@ -139,6 +139,12 @@ def validate(base, book, cfg, timed=False):
                         name in CUES and -1 <= pan <= 1 and 0 <= gain <= 1,
                         "check effect name, gain and pan",
                     )
+            if "camera" in b:
+                import camera
+                require(stage != "cover", "keep the thumbnail still")
+                camera.validate(b["camera"], b["frames"]/30 if timed else None)
+            require(b.get("entrance", "rise") in ("rise", "slide", "soft", "stamp"),
+                    "caption entrance should be rise, slide, soft or stamp")
             if "lead" in b:
                 require(0 <= b["lead"] <= 10 and (b.get("voice") or b.get("say")),
                         "lead needs speech and 0–10 seconds")

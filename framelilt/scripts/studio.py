@@ -17,6 +17,7 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 from render import MONO, ROOT, blank, ease, font, label, place, pop, roundbox, shade
 from sound import FPS
 import scenes
+import camera
 
 PAPER = "#f3f3f3"
 INK = "#161616"
@@ -224,14 +225,23 @@ def typography(b):
     return result
 
 
-def lettering(im, words, t, cy, progress, zoom=1):
+def lettering(im, words, t, cy, progress, zoom=1, entrance="rise"):
     for a, x, y, at, plate in words:
         r = ease((t - at + 0.105) / 0.365)
         if r <= 0:
             continue
         xx = 540 + x * zoom
         yy = cy + y * zoom + 46 * (0.5 - progress)
-        if plate:
+        if entrance == "slide":
+            place(im, a, xx + 112 * (1-r), yy, zoom, r)
+        elif entrance == "soft":
+            if r < .85:
+                a = a.filter(ImageFilter.GaussianBlur(7 * (1-r)))
+            place(im, a, xx, yy + 25*(1-r), zoom, r)
+        elif entrance == "stamp":
+            progress_in = pop((t-at+.08)/.34)
+            place(im, a, xx, yy, zoom*(.65+.35*progress_in), r)
+        elif plate:
             place(im, a, xx, yy, zoom * (0.85 + 0.15 * r), r)
         else:
             if r < 0.78:
@@ -1015,8 +1025,10 @@ def stage_frame(b, base, words, t):
             place(im, shade(a), 540, 801 + 235 * j + (1 - z) * 131, 0.81 + 0.19 * z, z)
     else:
         raise ValueError(stage)
+    im = camera.move(im, b, t)
     if cy is not None:
-        lettering(im, words, t, b.get("caption_y", cy), u, zoom)
+        lettering(im, words, t, b.get("caption_y", cy), u, zoom, b.get("entrance","rise"))
+    im = camera.transition(im,b,t,PAPER)
     if stage != "number":
         text(
             im,

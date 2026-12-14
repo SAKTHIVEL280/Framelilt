@@ -20,6 +20,10 @@ Break caption lines with / and enclose emphasized spans in asterisks within a li
 
 Each cues entry is [local seconds, effect, linear gain, pan]. Negative seconds lead into a beat. Try lift at −0.20, swipe at −0.13, a quiet key or snap at a click, land or drop on a large arrival, pop at a badge and bell at the payoff. A starting gain of 0.1 is usually audible. Pan ranges from −1 to 1. An empty array leaves voice and music. width scales music stereo width, default 1. Keep it consistent across shots.
 
+## Follow the action
+
+Use [camera keys and type entrances](camera.md) for a deliberate push, pullback or change in viewpoint. Test shot pairs together before applying exit_move and enter_move. Keep the selectable cover sharp.
+
 ## Choose the action
 
 |Stage|Inputs and direction|

@@ -8,7 +8,11 @@ An agent skill for making narrated vertical software explainers. FrameLilt combi
 
 [Brand kit and logo files](brand/README.md)
 
-## Beta 5
+## Beta 6
+
+Compose camera moves around a specific control, leave captions anchored and hand off between shots with a short directional transition. [The camera guide](framelilt/references/camera.md) includes a two-shot example and a local comparison tool for measuring pacing, contrast, audio and long holds.
+
+## Covers and playback
 
 Plan a [thumbnail inside the film](framelilt/references/covers.md), compare three designs and export the selected frame with its timestamp. Rendered projects without a cover receive a contrast-based candidate to inspect. Use [the motion recipes](framelilt/references/styles.md#make-the-video-demonstrate-its-own-claim) to demonstrate a sound cue, track the recorded waveform or replay an earlier shot on a phone.
 

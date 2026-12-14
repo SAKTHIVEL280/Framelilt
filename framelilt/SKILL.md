@@ -23,6 +23,8 @@ Deliver a playable MP4, captions, thumbnail, selection time and editable sources
 
 ## Direct the film
 
+Read [camera and comparison techniques](references/camera.md) before blocking a new film. Identify a subject that deserves a close-up and a relationship that needs a wider view. Coordinate camera keys, caption entrances and sound. If relevant footage is available, compare the rendered film with clips of the same treatment using scripts/benchmark.py. Review any differences, correct the specific shots and inspect the new encode.
+
 Use [the finishing guide](references/finishing.md) for the shot plan, type hierarchy, sound timing and final review. For a new film, storyboard the problem, action and proof before committing to the full script. Test the most demanding transition at phone size early. Reserve time to correct it before rendering the full film.
 
 For sequence layers, choose flow to pass through intermediate positions, soft for a controlled landing and smooth for distinct stops. Study [the matched cut example](examples/motion.json). Match the position of the subject across a cut when the viewer needs to follow it.
